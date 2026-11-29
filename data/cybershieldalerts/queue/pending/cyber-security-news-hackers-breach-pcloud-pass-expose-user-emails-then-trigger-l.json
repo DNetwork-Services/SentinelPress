@@ -1,0 +1,54 @@
+{
+  "id": "cyber-security-news-hackers-breach-pcloud-pass-expose-user-emails-then-trigger-l",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "Cyber Security News",
+    "category": "Cybersecurity"
+  },
+  "article": {
+    "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+    "link": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+    "description": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported getting unfamiliar device alerts even though they had two-factor authentication (2FA) enabled. The company said it quickly contained the attack and that its separate [&#8230;] The post Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA appeared first on Cyber Security News.",
+    "content": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported getting unfamiliar device alerts even though they had two-factor authentication (2FA) enabled. The company said it quickly contained the attack and that its separate cloud storage service was not affected. The notice said passwords, notes, and other vault contents were not compromised. pCloud did not disclose how many accounts were affected or explain how the attackers obtained the email addresses. That leaves users with two separate questions: what the attackers accessed and what the alerts actually recorded. pCloud Pass Sent Login Alerts Despite 2FA The distinction between a login attempt and a completed sign-in matters. An alert that appears to say a new device connected can make a user think someone got into the account. But pCloud described the activity as login attempts and said its system sent notifications automatically to the exposed addresses. It did not say whether any of those attempts resulted in a successful sign-in. According to pCloud’s two-factor authentication guide, signing in from a new device or browser normally requires a security code when 2FA is enabled. An unexpected alert is worth checking, but receiving one does not prove that an attacker passed or bypassed that check. The company has not explained why some users saw wording that appeared to indicate a device had connected. pCloud Pass uses client-side encryption, which means it encrypts passwords, payment details, and notes on the user’s device. The master password unlocks the vault. It serves a different purpose from the security code that verifies a sign-in. Access to a user’s email address alone does not unlock the vault. The company says stored data was not compromised, but its notice does not say whether attackers accessed or copied encrypted vault files. That is a meaningful distinction. Cyber Security News previously covered the LastPass breach and its fallout, a separate incident in which attackers obtained encrypted vault copies. No such theft has been confirmed in the pCloud Pass attack. Open pCloud through the official app or a saved bookmark instead of using a link in the alert. Check your account for unfamiliar devices or activity. If you spot something you do not recognize, contact pCloud support through its official site and change your account password there. Keep 2FA turned on and save the original message so support can check when it arrived and what it said. Exposed email addresses also give attackers a way to send convincing follow-up messages. A fake alert could ask users to verify a device or enter a master password on a lookalike page. Cyber Security News has reported on how phishing campaigns use fake login pages. A familiar sender address is not enough to trust a message, and pCloud says it will never ask for a master password or recovery words by email, phone, or chat. For now, pCloud says the confirmed exposure is limited to email addresses. Whether any login attempt succeeded remains unanswered. Give your SOC the alert context on the latest threats to stop incidents quickly -> Integrate Threat Intel from 16K SOCs The post Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA appeared first on Cyber Security News.",
+    "pubDate": "Sun, 29 Nov 2026 02:23:36 +0000",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/pCloud-Data-Breach.webp"
+  },
+  "score": 0.9531129012345679,
+  "selectedAt": "2026-11-29T10:49:58.840Z",
+  "generated": {
+    "caption": "Ever get a login alert for an account you didn't touch, even with 2FA on?\n\npCloud Pass, a password manager, recently faced a cyberattack that exposed a small number of user email addresses. This triggered automatic login attempt alerts for some users, despite having 2FA enabled. pCloud states user passwords and vault contents were NOT compromised, and they contained the attack quickly.\n\nStay informed! Save this post, share it with others, and follow @CyberShieldAlerts for daily updates.",
+    "script": "Your pCloud Pass account just triggered alarming login alerts, even with two-factor authentication! Hackers breached pCloud Pass, exposing user emails. This led to automatic login attempts, and some users saw unfamiliar device alerts, despite having 2FA enabled. While pCloud says passwords and vault contents were not compromised, and successful sign-ins aren't confirmed, the exposed emails increase your risk of targeted phishing attacks. Don't click links in any email alerts! Always open pCloud directly through the official app or a saved bookmark. Check your account for unfamiliar devices or activity. If you find anything suspicious, contact pCloud support via their official site and change your password there immediately. Keep 2FA turned on! Remember, pCloud will never ask for your master password by email, phone, or chat.",
+    "hashtags": [
+      "pcloudpass",
+      "emailexposure",
+      "databreach",
+      "cybersecurity",
+      "passwordmanager"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "pCloud Pass",
+        "headlineRest": "Breached, Exposing User Emails & Triggering Login Alerts",
+        "body": "pCloud Pass, a password manager, recently experienced a cyberattack that exposed a small number of user email addresses. This incident led to login attempts, triggering automatic security alerts for some users, even those with two-factor authentication (2FA) enabled. While pCloud quickly contained the attack and asserts that passwords and vault contents were not compromised, it did not clarify if any login attempts succeeded or how the email addresses were obtained. Users are advised to access pCloud through official channels, diligently check accounts for any unfamiliar activity, and contact support if suspicious events are noticed. Remain vigilant against potential phishing attempts that might leverage the exposed email addresses.",
+        "hindiSummary": "pCloud Pass में सेंध के कारण कुछ उपयोगकर्ताओं के ईमेल पते उजागर हुए, जिससे लॉगिन अलर्ट सक्रिय हो गए।",
+        "imageQuery": "Password manager security alert"
+      }
+    ],
+    "generatedAt": "2026-11-29T10:50:25.226Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyber-security-news-hackers-breach-pcloud-pass-expose-user-emails-then-trigger-l-slide-01.png"
+    ],
+    "renderedAt": "2026-11-29T10:50:48.426Z",
+    "reelVideo": "cyber-security-news-hackers-breach-pcloud-pass-expose-user-emails-then-trigger-l-reel.mp4",
+    "reelDurationSeconds": 50.247982,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "aa26b1f9f4144254",
+  "notifiedAt": "2026-11-29T10:53:21.932Z"
+}
