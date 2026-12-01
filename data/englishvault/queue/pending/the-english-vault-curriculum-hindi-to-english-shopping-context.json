@@ -11,38 +11,44 @@
     "link": "topic://englishvault/translation-shopping",
     "description": "Hindi: 'क्या आपके पास इसका बड़ा साइज़ है?' English: 'Do you have this in a bigger size?' Teaching point: natural English phrasing avoids literally translating 'बड़ा साइज़' as 'big size' — native speakers say 'a bigger size' or 'a larger size'.",
     "content": "Hindi: 'क्या आपके पास इसका बड़ा साइज़ है?' English: 'Do you have this in a bigger size?' Teaching point: natural English phrasing avoids literally translating 'बड़ा साइज़' as 'big size' — native speakers say 'a bigger size' or 'a larger size'.",
-    "pubDate": "2026-11-10T10:14:31.773Z",
+    "pubDate": "2026-12-01T19:44:49.817Z",
     "image": ""
   },
   "score": 1,
-  "selectedAt": "2026-11-10T10:14:31.773Z",
+  "selectedAt": "2026-12-01T19:44:49.817Z",
   "generated": {
-    "caption": "Ever asked for a \"big size\" while shopping? 🤔 It's a common mistake! Instead of a literal translation, native speakers say \"a bigger size\" or \"a larger size.\" For example: \"Do you have this in a bigger size?\" Sounds much more natural!\n\nSave this tip for your next shopping trip and follow @TheEnglishVault for more daily English lessons!",
-    "script": "Shopping karte time, 'big size' bolne ki galti aap bhi karte ho kya? Sunne mein theek lagta hai, par ye galat hai! Basically, jab hume poochhna hota hai 'kya aapke paas iska bada size hai?', we often just translate it to 'Do you have this in a big size?'. But naturally, English speakers don't say 'big size' like that. They'll say 'a bigger size' or 'a larger size'. Iska matlab hai, 'bada size' ke liye proper phrase hai 'bigger size' ya 'larger size'. Jaise ye sentence: \"Do you have this in a bigger size?\" Toh next time, jab bhi kapde ya kuch bhi shopping kar rahe ho aur 'bada size' mangna ho, toh yaad rakhna, it's always 'a bigger size' or 'a larger size'. Ab hua confusion clear? Comment mein batao aapko ye tip pehle se pata thi ya nahi! Aur aise hi English tips ke liye The English Vault ko follow karo!",
-    "hashtags": [],
+    "caption": "Ever asked for a \"big size\" in a shop and felt a little off? 🤔 When shopping in English, native speakers say \"a bigger size\" or \"a larger size\" if they need a different size for an item. It sounds much more natural! Try: \"Do you have this in a bigger size?\"\n\nSave this gem for your next shopping trip! Follow @EnglishVault for daily English tips.",
+    "script": "Shop pe 'bada size' maangna ho toh 'big size' bolte ho kya? Ye mistake bohot log karte hain! Actually, jab bhi hum shopping karte hain aur bolna ho 'kya aapke paas iska bada size hai?', toh 'big size' nahi bolte. Native English speakers 'a bigger size' ya 'a larger size' use karte hain. Jaise, 'Do you have this in a bigger size?' Yahan 'bada size' ke liye 'bigger size' ka use hua hai. 'Big size' sounds unnatural to them. Toh next time, remember, 'bada size' ke liye hamesha 'a bigger size' ya 'a larger size' bolo. Ab samajh aaya na? Comment mein batao aapne bhi ye galti ki thi kya, aur follow karo for more English tips!",
+    "hashtags": [
+      "shoppingsentences",
+      "naturalenglish",
+      "learnenglish",
+      "spokenenglish",
+      "hinditoenglish"
+    ],
     "slides": [
       {
         "type": "newscard",
         "badgeInitials": "EV",
-        "headlineHighlight": "Big Size",
-        "headlineRest": "Is Actually Wrong — Here's Why",
-        "body": "When translating 'बड़ा साइज़' from Hindi to English, many learners might say 'big size'. However, this is not natural English. Native speakers typically use 'a bigger size' or 'a larger size' instead. For example, to ask 'क्या आपके पास इसका बड़ा साइज़ है?', the correct phrasing is 'Do you have this in a bigger size?' This subtle difference makes your English sound much more fluent and natural.",
-        "hindiSummary": "क्या आपके पास इसका बड़ा साइज़ है? का सही अनुवाद है Do you have this in a bigger size?",
-        "imageQuery": "customer asking for clothes size"
+        "headlineHighlight": "A Bigger Size",
+        "headlineRest": "— Not 'Big Size'!",
+        "body": "When you're shopping and want to ask for a larger version of an item, the Hindi phrase 'क्या आपके पास इसका बड़ा साइज़ है?' is common. While a literal translation might lead to 'Do you have this in big size?', this isn't how native English speakers typically phrase it. The natural and correct way to ask is 'Do you have this in *a bigger size*?' or 'Do you have this in *a larger size*?'. Remember to use the comparative form 'bigger' or 'larger' with the indefinite article 'a' for smooth conversation.",
+        "hindiSummary": "'क्या आपके पास इसका बड़ा साइज़ है?' का सही और स्वाभाविक अंग्रेजी अनुवाद है 'Do you have this in a bigger size?'",
+        "imageQuery": "person shopping asking size"
       }
     ],
-    "generatedAt": "2026-11-11T09:45:02.352Z"
+    "generatedAt": "2026-12-01T19:45:41.670Z"
   },
   "render": {
     "slideImages": [
       "the-english-vault-curriculum-hindi-to-english-shopping-context-slide-01.png"
     ],
-    "renderedAt": "2026-11-11T09:45:12.047Z",
+    "renderedAt": "2026-12-01T19:45:47.215Z",
     "reelVideo": "the-english-vault-curriculum-hindi-to-english-shopping-context-reel.mp4",
-    "reelDurationSeconds": 63.24,
+    "reelDurationSeconds": 49.824,
     "hasVoiceover": true,
     "musicTrack": null
   },
   "approvalHash": "c022ef97fd1ee793",
-  "notifiedAt": "2026-11-11T09:48:36.480Z"
+  "notifiedAt": "2026-12-01T19:49:06.888Z"
 }
