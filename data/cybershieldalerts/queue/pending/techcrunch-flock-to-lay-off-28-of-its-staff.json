@@ -1,0 +1,54 @@
+{
+  "id": "techcrunch-flock-to-lay-off-28-of-its-staff",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "TechCrunch",
+    "category": "Technology"
+  },
+  "article": {
+    "title": "Flock to lay off 28% of its staff",
+    "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+    "description": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+    "content": "",
+    "pubDate": "Wed, 02 Dec 2026 19:39:10 +0000",
+    "image": ""
+  },
+  "score": 0.9709177808641976,
+  "selectedAt": "2026-12-03T00:53:15.278Z",
+  "generated": {
+    "caption": "Public safety tech company Flock is laying off 28% of its staff. \n\nThis major cut follows an earlier workforce reduction in October, marking the second significant downsizing for the company in a short period. \n\nWhat does this mean for the future of their public safety platforms? \n\nHit save and share this update, and follow @CyberShieldAlerts for daily tech and security news. 🛡️",
+    "script": "Public safety company Flock is laying off twenty-eight percent of its staff. This comes after the company already underwent another staff reduction back in October. The cuts mean a large portion of the workforce is losing their jobs in this second round. Check your subscriptions and stay informed on tech industry shifts by following CyberShield Alerts.",
+    "hashtags": [
+      "flock",
+      "techlayoffs",
+      "cybersecurity",
+      "infosec",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Flock Safety",
+        "headlineRest": "to Lay Off 28% of Its Staff in Second Reduction",
+        "body": "Public safety company Flock is cutting 28% of its workforce following an earlier staff reduction in October. This significant downsizing impacts a large portion of the company's employees. Affected individuals and industry observers are monitoring the ongoing changes within the organization.",
+        "hindiSummary": "सार्वजनिक सुरक्षा कंपनी Flock अपने कर्मचारियों की संख्या में 28% की कटौती करने जा रही है।",
+        "imageQuery": "corporate office layoffs business downturn"
+      }
+    ],
+    "generatedAt": "2026-12-03T00:53:18.669Z"
+  },
+  "render": {
+    "slideImages": [
+      "techcrunch-flock-to-lay-off-28-of-its-staff-slide-01.png"
+    ],
+    "renderedAt": "2026-12-03T00:53:24.094Z",
+    "reelVideo": "techcrunch-flock-to-lay-off-28-of-its-staff-reel.mp4",
+    "reelDurationSeconds": 17.925805,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "cc8ba091f41834f6",
+  "notifiedAt": "2026-12-03T00:56:04.885Z"
+}
