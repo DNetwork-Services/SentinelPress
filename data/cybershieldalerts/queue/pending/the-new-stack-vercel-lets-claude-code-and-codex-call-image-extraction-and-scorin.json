@@ -1,0 +1,54 @@
+{
+  "id": "the-new-stack-vercel-lets-claude-code-and-codex-call-image-extraction-and-scorin",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The New Stack",
+    "category": "DevOps"
+  },
+  "article": {
+    "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+    "link": "https://thenewstack.io/vercel-mcp-inference-tools/",
+    "description": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel&#8217;s AI Gateway The post Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key appeared first on The New Stack.",
+    "content": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel&rsquo;s AI Gateway without configuring a separate API key or switching the model powering their coding session. Four inference tools arrive On Wednesday, Vercel introduced four inference tools to its MCP server. The four tools &mdash; generate_ai_gateway_text, generate_ai_gateway_image, generate_ai_gateway_decision and generate_ai_gateway_extraction &mdash; support text and image generation, decision-making, and structured data extraction, with inference requests authenticated through an existing Vercel MCP connection and billed against the team&rsquo;s AI Gateway credits. &#8230;the company has been surprised by how much MCP is being used for applications it had not traditionally considered part of its business. Vercel CTO Malte Ubl tells The New Stack that the opportunity is &ldquo;primarily not about other LLMs.&rdquo; He points instead to bringing specialized models into coding workflows and says the company has been surprised by how much MCP is being used for applications it had not traditionally considered part of its business. Developers could previously give coding agents access to external models through custom integrations. The company now offers that capability through the protocol many developers already use to connect agents to tools. Claude Code, for example, could call an image generation model to create an application&rsquo;s visual assets and use the decision tool to evaluate the results without requiring a developer to integrate either model&rsquo;s API. Calling models through MCP According to Vercel&rsquo;s technical documentation, the text generation tool accepts a conversation and a model ID but does not support tool calling by the invoked model. The decision tool can evaluate multiple questions about the same input in a single inference request and returns probabilities for boolean questions, selections from predefined options, or scores against an ordered scale. The extraction tool supports typed fields from PDFs, images, and text. While Ubl did not disclose cost or performance improvement figures, the decision tool supports confidence-based fallback. Vercel bills for both inference requests when an evaluation falls below the specified threshold and triggers a second model. Limits, latency, and cost Text generation calls time out after 100 seconds and have a default output limit of 8,000 tokens, expandable to 32,000, inclusive of reasoning tokens. Vercel advises against retrying an unchanged request because the original call may have already incurred the full inference cost. Vercel advises against retrying an unchanged request because the original call may have already incurred the full inference cost. Agents manage AI Gateway Coding agents gained administrative access to AI Gateway with Vercel&rsquo;s November 24 update. Agents with the appropriate team permissions can configure routing policies and manage spending limits down to the individual user level. Through MCP, teams can also modify virtual models to change providers or data retention settings without updating individual coding harness configurations. Asynchronous inference through MCP In a Wednesday post on X, Vercel CEO Guillermo Rauch points to further applications for the integration, including &ldquo;getting callbacks on image/video generation, scheduling batch AI inference&rdquo; once MCP Events are more widely deployed. &ldquo;getting callbacks on image/video generation, scheduling batch AI inference.&#8221; Agents can subscribe to deployment events since the company&rsquo;s October 30 MCP update, with filters at the team, project, and environment levels. The server manages expiring webhook subscriptions and delivers signed event payloads. Wednesday&rsquo;s release does not extend that mechanism to inference completion callbacks or batch scheduling. The post Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key appeared first on The New Stack.",
+    "pubDate": "Thu, 03 Dec 2026 20:25:04 +0000",
+    "image": ""
+  },
+  "score": 0.9608168796296297,
+  "selectedAt": "2026-12-04T03:28:14.662Z",
+  "generated": {
+    "caption": "Developers can now use coding assistants like Claude Code to call specialized AI models directly through Vercel—no separate API keys required. \n\nVercel added four new tools to its server protocol, allowing agents to generate images, extract data, and score decisions seamlessly. Requests authenticate through existing connections and bill straight to team gateway credits. \n\nSave this post and follow @CyberShieldAlerts for daily security and AI updates!",
+    "script": "Developers can now use Claude Code and Codex to call specialized AI models directly through Vercel without configuring a separate API key. Vercel just introduced four new inference tools to its Model Context Protocol server for text generation, image creation, decision making, and structured data extraction. These requests are authenticated through an existing Vercel connection and billed against your team's AI Gateway credits. Coding agents can also manage routing policies and spending limits, while teams can modify virtual models without updating individual configurations. Check your Vercel settings and update your integrations to explore these new inference tools today.",
+    "hashtags": [
+      "vercel",
+      "claudecode",
+      "infosec",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Vercel MCP Server",
+        "headlineRest": "Adds Inference Tools for AI Models Without API Keys",
+        "body": "Vercel has introduced four new inference tools to its MCP server, allowing developers using Claude Code, Codex, and other coding agents to invoke AI models without configuring separate API keys. The tools support text generation, image creation, decision-making, and structured data extraction, with requests authenticated through an existing Vercel MCP connection and billed against AI Gateway credits. This integration enables coding agents to leverage specialized models directly within workflows while managing routing policies, spending limits, and virtual model configurations.",
+        "hindiSummary": "वर्सेल ने डेवलपर्स के लिए बिना एपीआई कुंजी के एआई मॉडल का उपयोग करने हेतु नए टूल पेश किए हैं।",
+        "imageQuery": "coding agent software development technology"
+      }
+    ],
+    "generatedAt": "2026-12-04T03:28:25.298Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-new-stack-vercel-lets-claude-code-and-codex-call-image-extraction-and-scorin-slide-01.png"
+    ],
+    "renderedAt": "2026-12-04T03:28:42.380Z",
+    "reelVideo": "the-new-stack-vercel-lets-claude-code-and-codex-call-image-extraction-and-scorin-reel.mp4",
+    "reelDurationSeconds": 38.986304,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "ead5d8ff6e494725",
+  "notifiedAt": "2026-12-04T03:31:27.105Z"
+}
