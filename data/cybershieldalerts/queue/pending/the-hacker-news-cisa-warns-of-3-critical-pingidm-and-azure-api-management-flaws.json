@@ -1,0 +1,54 @@
+{
+  "id": "the-hacker-news-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The Hacker News",
+    "category": "Hacking News"
+  },
+  "article": {
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+    "content": "",
+    "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+  },
+  "score": 0.9712282962962963,
+  "selectedAt": "2026-12-05T11:01:53.065Z",
+  "generated": {
+    "caption": "Hackers are actively exploiting three critical security flaws right now. 🚨\n\nCISA just added serious vulnerabilities in Ping Identity PingIDM and Microsoft Azure API Management to its list of actively targeted security holes. Federal agencies have until December 7 to apply the necessary software patches and secure their systems. \n\nHave you checked your enterprise integrations this week? Let us know below!\n\n📌 Save this post to protect your feed, and follow @CyberShieldAlerts for daily security updates!",
+    "script": "Three critical security flaws impacting PingIDM and Microsoft Azure API Management are now under active exploitation. The Cybersecurity and Infrastructure Security Agency just added these vulnerabilities to its Known Exploited Vulnerabilities catalog. Federal agencies have been ordered to apply patches by December 7th to prevent potential breaches. Because these flaws are actively being exploited in the wild, the stakes are extremely high. Check your software settings and update your systems immediately.",
+    "hashtags": [
+      "pingidm",
+      "azureapimanagement",
+      "cisa",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "CISA Warns of",
+        "headlineRest": "3 Critical Flaws Under Active Exploitation",
+        "body": "The U.S. Cybersecurity and Infrastructure Security Agency has added three severe vulnerabilities impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog. Federal civilian agencies are required to apply the necessary patches by December 7, 2026, to mitigate active exploitation risks. Security teams should immediately review affected software and implement vendor-provided updates.",
+        "hindiSummary": "CISA ने पिंगIDM और एज़ूर एपीआई प्रबंधन में सक्रिय रूप से शोषित तीन गंभीर कमज़ोरियों की चेतावनी दी है।",
+        "imageQuery": "cyber security alert warning digital threat"
+      }
+    ],
+    "generatedAt": "2026-12-05T11:02:04.901Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-hacker-news-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-slide-01.png"
+    ],
+    "renderedAt": "2026-12-05T11:02:19.502Z",
+    "reelVideo": "the-hacker-news-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-reel.mp4",
+    "reelDurationSeconds": 30.4878,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "889b456aa7e968f8",
+  "notifiedAt": "2026-12-05T11:04:54.430Z"
+}

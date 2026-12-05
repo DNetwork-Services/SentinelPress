@@ -11,44 +11,44 @@
     "link": "topic://englishvault/quiz-fill-in-blank-preposition",
     "description": "Quiz format: 'She has been working ___ this company ___ five years. a) at / for  b) in / since  c) at / since  d) on / for' Answer: a) 'at this company' and 'for five years' (duration). Teaching point: use 'since' with a starting point in time, 'for' with a duration.",
     "content": "Quiz format: 'She has been working ___ this company ___ five years. a) at / for  b) in / since  c) at / since  d) on / for' Answer: a) 'at this company' and 'for five years' (duration). Teaching point: use 'since' with a starting point in time, 'for' with a duration.",
-    "pubDate": "2026-10-31T08:41:13.927Z",
+    "pubDate": "2026-12-05T11:01:53.067Z",
     "image": ""
   },
   "score": 1,
-  "selectedAt": "2026-10-31T08:41:13.928Z",
+  "selectedAt": "2026-12-05T11:01:53.067Z",
   "generated": {
-    "caption": "Ever get confused between 'for' and 'since' when talking about time? 🤔 You're not alone!\n\nHere's the trick: Use 'for' to describe a *duration* (how long). Use 'since' to mark a *starting point* (when it began).\n\nFor example: She has been working *for* five years.\n\nEasy, right? Save this post & follow @TheEnglishVault for daily English tips!",
-    "script": "Company ke saath 'at' ya 'in'? Aur 'for' five years ya 'since' five years? Ye confusion sabko hota hai! Dekho, jab hum kisi company mein kaam karne ki baat karte hain, toh mostly 'at' use karte hain. Jaise, 'She has been working at this company'. Samajh gaye? Ab time ke liye. 'For' use karte hain jab aap ek duration batate ho, kitne time se koi kaam ho raha hai. Jaise, 'for five years'. Aur 'since' tab use hota hai jab aap ek specific starting point ki baat karte ho, like 'since 2010'. Toh, the correct sentence is 'She has been working at this company for five years'. 'At' company ke liye aur 'for' duration ke liye. Ab clear ho gaya na? Comment mein batao aapko ye rule pata tha ya nahi! Aur aise hi quick English tips ke liye The English Vault ko follow karo!",
+    "caption": "Ever mixed up *for* and *since* when talking about time? ⏱️ \n\nHere’s a quick tip from our latest quiz! When talking about a duration—like \"five years\"—we use **for**. But if you're mentioning a specific starting point in time, you'd use *since*. Also, remember we work **at** a company! \n\nCan you guess the full answer to: *“She has been working ___ this company ___ five years”*? \n\nLet us know in the comments! 👇 Save this post and follow @TheEnglishVault for daily tips!",
+    "script": "Ye sentence fill karna hai aur aapko bhi confusion hoga ki 'since' aayega ya 'for'. \n\nSawal hai: She has been working dash this company dash five years. \n\nYahan company ke liye 'at this company' aayega aur paanch saal ek duration hai, isliye 'for five years' use hoga. \n\nToh correct option hai 'at' aur 'for'. \n\nSave kar lo taaki agli baar preposition mein galti na ho!",
     "hashtags": [
-      "prepositions",
-      "forvssince",
+      "englishprepositions",
       "englishgrammar",
+      "vocabularybuilder",
       "learnenglish",
-      "englishseekhen"
+      "hinditoenglish"
     ],
     "slides": [
       {
         "type": "newscard",
         "badgeInitials": "EV",
         "headlineHighlight": "For vs. Since",
-        "headlineRest": "— The Key to Time Prepositions",
-        "body": "Mastering prepositions like 'for' and 'since' is crucial for precise English. We use 'for' to express a duration of time, indicating how long something has lasted. For example, in 'She has been working at this company for five years,' 'for five years' tells us the total length of her employment. In contrast, 'since' refers to a specific starting point in time, like 'since 2018' or 'since Monday'. Remember, 'at' is used for specific locations, such as 'at this company'.",
-        "hindiSummary": "'For' का प्रयोग समय की अवधि (कितने समय से) बताने के लिए किया जाता है, जबकि 'since' का प्रयोग समय के शुरुआती बिंदु (कब से) बताने के लिए होता है।",
-        "imageQuery": "Time duration concept"
+        "headlineRest": " — Master Time Prepositions Easily",
+        "body": "When talking about time in English, knowing when to use 'for' and 'since' is essential. We use 'since' with a specific starting point in time, while 'for' is used to measure a duration, such as 'for five years'. Similarly, we say 'at this company' to describe a workplace correctly.",
+        "hindiSummary": "समय की अवधि के लिए 'for' और निश्चित शुरुआत के समय के लिए 'since' का प्रयोग किया जाता है।",
+        "imageQuery": "calendar clock time duration corporate office"
       }
     ],
-    "generatedAt": "2026-10-31T08:42:21.773Z"
+    "generatedAt": "2026-12-05T11:02:16.633Z"
   },
   "render": {
     "slideImages": [
       "the-english-vault-curriculum-quiz-fill-in-the-correct-preposition-slide-01.png"
     ],
-    "renderedAt": "2026-10-31T08:42:23.687Z",
+    "renderedAt": "2026-12-05T11:02:20.674Z",
     "reelVideo": "the-english-vault-curriculum-quiz-fill-in-the-correct-preposition-reel.mp4",
-    "reelDurationSeconds": 62.88,
+    "reelDurationSeconds": 27.672,
     "hasVoiceover": true,
     "musicTrack": null
   },
   "approvalHash": "6dcfa4a97ee80d02",
-  "notifiedAt": "2026-10-31T08:44:44.022Z"
+  "notifiedAt": "2026-12-05T11:04:56.959Z"
 }
