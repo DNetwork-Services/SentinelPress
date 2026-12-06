@@ -1,0 +1,54 @@
+{
+  "id": "cyber-security-news-woolworths-confirms-customer-data-stolen-in-cyberattack-on-1",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "Cyber Security News",
+    "category": "Cybersecurity"
+  },
+  "article": {
+    "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+    "link": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+    "description": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records. The supermarket operator disclosed the breach on 4 December 2026. Chief executive Amanda Bardwell later confirmed the theft in an email to customers. Woolworths has not said how many customers [&#8230;] The post Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database appeared first on Cyber Security News.",
+    "content": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records. The supermarket operator disclosed the breach on 4 December 2026. Chief executive Amanda Bardwell later confirmed the theft in an email to customers. Woolworths has not said how many customers had their information stolen. The 14 million figure refers to the number of records in the database, not the number of people affected. Woolworths Data Breach As Cyber Security News reported in its initial coverage, Woolworths detected unusual activity on Thursday night and confirmed on Friday morning that someone had accessed customer information. The initial disclosure established that attackers got into the database. Bardwell’s later email confirmed that they took some of the data. Woolworths has not publicly said how they gained access or how many records they copied. The information accessed included first and last names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers. Woolworths said credit card information, bank details, passwords, passports and driver licences were not affected. Bardwell also said transaction histories were not stolen. The breach did not affect New Zealand customers. The exact mix of information taken can vary by customer. In the separate 2022 breach at Woolworths subsidiary MyDeal, more than 2.2 million customers were affected, but about 1.2 million had only their email addresses exposed. Woolworths has not yet provided that level of detail for the Everyday Rewards breach. Woolworths took the database offline and restricted access to the Everyday Rewards app and website to protect customer information and points balances. The restrictions were a precaution, not evidence that points were stolen. Customers can still shop in stores, on the Woolworths website and through the main Woolworths shopping app. They can also scan physical or digital rewards cards at checkout, earn points and make standard redemptions. Members who chose Bank for Christmas cannot spend their saved rewards dollars until services are restored. Woolworths said those balances were safe and that it would notify members when access returned. Its official incident notice did not give a restoration date. Woolworths warned that the main risk is phishing: emails, text messages or calls from scammers posing as the retailer or Everyday Rewards. A message that uses a customer’s real name or rewards card number may look convincing, but neither detail proves who sent it. Woolworths says it will not ask customers for passwords or banking details by phone or message. If an unexpected message claims your points are frozen or asks you to verify your account, do not click its links or call a number it provides. Open the Woolworths Group website directly and use its published contact details. The Australian Cyber Security Center’s phishing guidance also advises against entering login details on pages opened through unexpected messages. Woolworths says it is notifying customers about the breach and will contact affected people directly as it learns more. The retailer is working with external cybersecurity specialists and has notified the Australian Cyber Security Center and the Office of the Australian Information Commissioner. Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents The post Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database appeared first on Cyber Security News.",
+    "pubDate": "Sun, 06 Dec 2026 02:34:06 +0000",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Woolworths-Data-Breach-1.webp"
+  },
+  "score": 0.9547116651234568,
+  "selectedAt": "2026-12-06T10:43:12.841Z",
+  "generated": {
+    "caption": "Your name, email, and home address could be in the hands of cybercriminals right now. 🚨\n\nWoolworths confirmed that hackers stole customer information from a massive database holding 14 million Australian customer and Everyday Rewards records. While financial details and passwords were not affected, stolen data includes names, dates of birth, and phone numbers. Watch out for convincing phishing scams using your real details.\n\n💾 Save and share to keep your friends safe, and follow @CyberShieldAlerts for daily security updates!",
+    "script": "Fourteen million records exposed in a major Woolworths data breach. Cybercriminals have stolen customer information from the Everyday Rewards database, including names, dates of birth, addresses, emails, phone numbers, and card numbers. Fortunately, credit card details, passwords, and driver licences were not affected. But criminals are already targeting victims with phishing scams pretending to be the retailer. Stay alert for suspicious messages and never click unexpected links.",
+    "hashtags": [
+      "woolworths",
+      "databreach",
+      "cyberattack",
+      "infosec",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Woolworths Cyberattack",
+        "headlineRest": "Exposes Customer Data in 14 Million-Record Database",
+        "body": "Woolworths Group confirmed that cybercriminals stole customer information after breaching a database containing approximately 14 million Australian customer and Everyday Rewards records. The compromised data includes names, dates of birth, addresses, email addresses, phone numbers, and rewards card numbers, though financial details and passwords remain unaffected. In response, Woolworths took the database offline and restricted access to the Everyday Rewards app and website as a precaution. Customers are urged to remain vigilant against phishing scams, as fraudsters may use stolen personal details to impersonate the retailer.",
+        "hindiSummary": "वूलवर्थ्स के डेटाबेस पर साइबर हमले से 14 मिलियन रिकॉर्ड तक पहुंच बनाई गई, जिससे ग्राहकों का व्यक्तिगत डेटा चोरी हो गया।",
+        "imageQuery": "hacker breaking into database computer"
+      }
+    ],
+    "generatedAt": "2026-12-06T10:43:22.665Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyber-security-news-woolworths-confirms-customer-data-stolen-in-cyberattack-on-1-slide-01.png"
+    ],
+    "renderedAt": "2026-12-06T10:43:30.273Z",
+    "reelVideo": "cyber-security-news-woolworths-confirms-customer-data-stolen-in-cyberattack-on-1-reel.mp4",
+    "reelDurationSeconds": 27.771066,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "d751192f556774d7",
+  "notifiedAt": "2026-12-06T10:46:05.837Z"
+}
