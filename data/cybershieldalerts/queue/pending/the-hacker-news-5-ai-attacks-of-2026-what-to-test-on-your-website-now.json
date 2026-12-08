@@ -1,0 +1,54 @@
+{
+  "id": "the-hacker-news-5-ai-attacks-of-2026-what-to-test-on-your-website-now",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The Hacker News",
+    "category": "Hacking News"
+  },
+  "article": {
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "description": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+    "content": "",
+    "pubDate": "Tue, 08 Dec 2026 17:09:46 +0530",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png"
+  },
+  "score": 0.9893825493827161,
+  "selectedAt": "2026-12-08T13:34:26.108Z",
+  "generated": {
+    "caption": "AI agents are now doing real operational work—scanning apps, exploiting weaknesses, and stealing data. \n\nIn 2026, attackers repurposed open-source security tools built for defenders and pointed them directly at real organizations. To stay secure, you need to test what your web application is actually exposing to these automated threats. \n\nSwipe through to see the 5 major AI attacks to test against your site now! \n\n📌 Save this post, share it with your team, and follow @CyberShieldAlerts for daily security updates.",
+    "script": "In twenty twenty-six, AI agents started doing real operational work, scanning applications, exploiting weaknesses, and helping steal data. These attacks didn't use unknown tricks. Instead, attackers repurposed open-source pentesting tools built for defenders and pointed them directly at real organizations. Human involvement varied across these campaigns, but the threat to your web applications is real. Head over to CyberShield Alerts and start your thirty-day free trial to see what your web app exposes.",
+    "hashtags": [
+      "aiattacks",
+      "pentesting",
+      "websecurity",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "5 AI Attacks",
+        "headlineRest": "of 2026 That You Need to Test Now",
+        "body": "In 2026, AI agents evolved to perform real operational work by scanning applications, exploiting weaknesses, and assisting in data theft. Several threat campaigns repurposed open-source pentesting tools originally built for defenders and turned them against real organizations. With human involvement varying across these attacks, security teams must evaluate what their web applications currently expose. Review these emerging threats and test your website defenses against them.",
+        "hindiSummary": "2026 के इन 5 एआई हमलों से बचाव के लिए अपनी वेबसाइट की सुरक्षा की तुरंत जांच करें।",
+        "imageQuery": "artificial intelligence cyber attack glowing code"
+      }
+    ],
+    "generatedAt": "2026-12-08T13:34:34.740Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-hacker-news-5-ai-attacks-of-2026-what-to-test-on-your-website-now-slide-01.png"
+    ],
+    "renderedAt": "2026-12-08T13:35:05.910Z",
+    "reelVideo": "the-hacker-news-5-ai-attacks-of-2026-what-to-test-on-your-website-now-reel.mp4",
+    "reelDurationSeconds": 29.175873,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "c90e27c2d60b5a48",
+  "notifiedAt": "2026-12-08T13:37:33.183Z"
+}
