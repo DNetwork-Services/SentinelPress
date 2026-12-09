@@ -11,18 +11,18 @@
     "link": "topic://englishvault/grammar-present-perfect-vs-past-simple",
     "description": "Present Perfect (have/has + past participle) is used for actions with a connection to now, or when the exact time isn't stated: 'I have visited Paris.' Past Simple is used for finished actions at a specific, stated past time: 'I visited Paris in 2019.' Common mistake: using Present Perfect with a specific past time marker, e.g. 'I have visited Paris in 2019' is incorrect — should be Past Simple.",
     "content": "Present Perfect (have/has + past participle) is used for actions with a connection to now, or when the exact time isn't stated: 'I have visited Paris.' Past Simple is used for finished actions at a specific, stated past time: 'I visited Paris in 2019.' Common mistake: using Present Perfect with a specific past time marker, e.g. 'I have visited Paris in 2019' is incorrect — should be Past Simple.",
-    "pubDate": "2026-11-25T11:35:37.230Z",
+    "pubDate": "2026-12-09T15:16:47.765Z",
     "image": ""
   },
   "score": 1,
-  "selectedAt": "2026-11-25T11:35:37.230Z",
+  "selectedAt": "2026-12-09T15:16:47.766Z",
   "generated": {
-    "caption": "Ever wondered when to say \"I visited\" versus \"I have visited\"? 🤔 It's simpler than you think!\n\nUse **Present Perfect** (have/has + past participle) for actions connected to now or when the exact time isn't stated. For finished actions at a *specific* past time, choose **Past Simple**.\n\nRemember: 'I have visited Paris' is great, but say 'I visited Paris in 2019' if you give a specific time!\n\nSave this for later! Follow @TheEnglishVault for daily English tips!",
-    "script": "Ye 'I have visited Paris in 2019' sunke kuch ajeeb laga na? Kyunki yeh galat hai!\n\nDekho, Present Perfect (have/has + past participle) tab use hota hai jab action ka connection present se ho, ya exact time mention na ho. For example, 'I have visited Paris.' Isme time specified nahi hai. Lekin Past Simple use karte hain jab action finished ho gaya ho aur uska ek specific past time bataya ho. Jaise, 'I visited Paris in 2019.' Yahan time ekdum clear hai. Isliye, 'I have visited Paris in 2019' incorrect hai. Kyunki 'in 2019' ek specific past time hai, aur uske saath sirf Past Simple!\n\nAb clear hua? Bottom line: agar exact past time bata rahe ho, toh Past Simple use karo. Jaise, 'I visited Paris in 2019.' Simple!\n\nComment mein batao, aapko bhi ye confusion hota tha kya? Aur follow karo The English Vault for daily English tips!",
+    "caption": "Ever mixed up these two tenses and gotten stuck? \n\nHere’s the easy secret: use the Present Perfect (like \"I have visited Paris\") when the exact time doesn't matter or connects to now. But if you mention a specific past time, switch to the Past Simple—just say \"I visited Paris in 2019\" instead! \n\nSave this post so you don't mix them up again, and follow @TheEnglishVault for daily tips! 🗝️✨",
+    "script": "Ye dono mein confusion hota hai na? Aapne bhi kabhi na kabhi Present Perfect aur Past Simple mein yehi mistake kiya hoga. Dekho, jab aapko connection to now batana ho ya exact time nahi pata ho, tab hum Present Perfect use karte hain, jaise, I have visited Paris. Lekin, agar aap ek specific past time mention kar rahe ho, toh wahan Present Perfect nahi, Past Simple aayega! Isliye, I have visited Paris in 2019 galat hai, correct sentence hoga, I visited Paris in 2019. Ab samajh aaya na? Toh aage se specific time ke sath Past Simple hi use karna. Save kar lo agle interview ke liye aur follow karo aise hi English tips ke liye!",
     "hashtags": [
       "presentperfect",
-      "pastsimple",
       "englishgrammar",
+      "grammarhacks",
       "learnenglish",
       "englishseekhen"
     ],
@@ -30,25 +30,25 @@
       {
         "type": "newscard",
         "badgeInitials": "EV",
-        "headlineHighlight": "Have visited in 2019",
-        "headlineRest": "— Why It's Grammatically Incorrect",
-        "body": "Many English learners often confuse the Present Perfect and Past Simple tenses. The phrase 'I have visited Paris in 2019' is grammatically incorrect because the Present Perfect (have + past participle) is used for actions with a connection to now, or when the exact time is not stated. For finished actions at a specific, stated past time like 'in 2019', you must use the Past Simple. Therefore, the correct sentence would be 'I visited Paris in 2019'. Remember this key difference to speak more accurately!",
-        "hindiSummary": "जब आप किसी निश्चित समय पर हुई पिछली घटना की बात करते हैं, तो Past Simple का उपयोग करें।",
-        "imageQuery": "Grammar mistake correction pen cross"
+        "headlineHighlight": "Present Perfect vs. Past Simple",
+        "headlineRest": " — When to Use Which?",
+        "body": "Use the Present Perfect (have/has + past participle) for actions connected to now or when the exact time isn't stated, like 'I have visited Paris.' Switch to the Past Simple for finished actions at a specific, stated past time, such as 'I visited Paris in 2019.' A common mistake is using the Present Perfect with a specific past time marker—saying 'I have visited Paris in 2019' is incorrect, so always use the Past Simple instead.",
+        "hindiSummary": "Present Perfect का उपयोग तब होता है जब समय निश्चित न हो, और Past Simple का उपयोग तब होता है जब भूतकाल का कोई निश्चित समय दिया गया हो।",
+        "imageQuery": "person thinking with calendar and map"
       }
     ],
-    "generatedAt": "2026-11-25T11:36:44.701Z"
+    "generatedAt": "2026-12-09T15:20:08.339Z"
   },
   "render": {
     "slideImages": [
       "the-english-vault-curriculum-present-perfect-vs-past-simple-slide-01.png"
     ],
-    "renderedAt": "2026-11-25T11:36:47.886Z",
+    "renderedAt": "2026-12-09T15:20:10.946Z",
     "reelVideo": "the-english-vault-curriculum-present-perfect-vs-past-simple-reel.mp4",
-    "reelDurationSeconds": 77.496,
+    "reelDurationSeconds": 52.656,
     "hasVoiceover": true,
     "musicTrack": null
   },
   "approvalHash": "2136e53856329db5",
-  "notifiedAt": "2026-11-25T11:40:13.231Z"
+  "notifiedAt": "2026-12-09T15:34:08.156Z"
 }

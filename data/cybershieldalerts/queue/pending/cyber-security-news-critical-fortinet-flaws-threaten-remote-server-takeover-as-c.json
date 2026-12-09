@@ -1,0 +1,54 @@
+{
+  "id": "cyber-security-news-critical-fortinet-flaws-threaten-remote-server-takeover-as-c",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "Cyber Security News",
+    "category": "Cybersecurity"
+  },
+  "article": {
+    "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+    "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
+    "description": "Two critical Fortinet vulnerabilities could let remote attackers run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running the products on the public internet as of December 8, 2026. About half had at least one of the two relevant TCP ports open, but the scan could not [&#8230;] The post Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts appeared first on Cyber Security News.",
+    "content": "Two critical Fortinet vulnerabilities could let remote attackers run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running the products on the public internet as of December 8, 2026. About half had at least one of the two relevant TCP ports open, but the scan could not establish how many hosts were vulnerable. Fortinet published the flaws on November 10 alongside a third critical issue that can make an affected appliance send requests on an attacker’s behalf. Fortinet rated the three flaws 9.0, 9.0, and 9.3 under CVSS v3.1 and lists none as known to be exploited. Cyber Security News previously covered Fortinet’s November disclosures, including CVE-2026-126262, a SQL injection flaw that could allow unauthenticated code or command execution through the OFTP service on TCP port 514. CVE-2026-126260 affects the same service but lets an attacker trigger requests from the appliance. Both advisory summaries refer to FortiManager with FortiAnalyzer features, although their version tables do not repeat that condition. CVECVSSAffected ProductsVulnerabilityPortCVE-2026-1262619.0FortiManagerFGFM authorization flaw enables unauthenticated code execution.TCP 541CVE-2026-1262629.3FortiAnalyzer, FortiManagerOFTP SQL injection enables unauthenticated code execution.TCP 514 CVE-2026-126261 affects FortiManager’s FGFM service on TCP port 541. The flaw can let an attacker run code or commands before FortiManager verifies the registration password. Critical Fortinet Vulnerabilities FGFM is the protocol FortiManager uses to communicate with managed FortiGate devices. An earlier FortiManager authentication flaw also involved FGFM, but had different requirements. Roughly two-thirds of the hosts Censys found were FortiAnalyzer systems. About 42% of those had TCP port 514 open, while about 63% of FortiManager hosts had TCP port 541 open. An open port does not confirm which service is listening. The scan also could not tell whether FortiAnalyzer features were enabled on FortiManager and rarely showed the installed software version. The count measures internet exposure, not confirmed vulnerabilities or breaches. Censys ARC Perspective (source: Censys) According to Censys, versions 7.6.8 and 7.4.12 are the first fixed releases in their respective branches and are not affected by the separate critical JSON-RPC API flaw, CVE-2026-126170, disclosed the same day. FortiAnalyzer 8.0.2 and FortiManager 8.0.1 address the relevant port-related flaws but remain affected by the API issue. Fortinet’s API advisory lists 8.0.3 as upcoming and advises disabling the JSON API if it is enabled. On the 7.2 branch, Fortinet’s current SQL injection advisory lists 7.2.13 or later for both products. FortiManager 7.2.9 fixes the FGFM issue but does not fix the SQL injection flaw. Neither product’s 7.2 branch is affected by the request forgery issue. Administrators should verify installed versions and restrict access to TCP ports 514 and 541 to trusted systems that need them. That reduces exposure but does not replace patching. Teams should also review available logs and configuration changes on appliances that were reachable from untrusted networks while unpatched, even if they have since installed the updates. Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents The post Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts appeared first on Cyber Security News.",
+    "pubDate": "Wed, 09 Dec 2026 14:52:14 +0000",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Critical-Fortinet-Vulnerabilities-Threaten-Remote-Server-Takeover-as-Censys-Finds-3100-Exposed-Hosts-1.webp"
+  },
+  "score": 0.9977256728395062,
+  "selectedAt": "2026-12-09T15:16:47.764Z",
+  "generated": {
+    "caption": "Your network management tools could be wide open to remote attackers right now. 🔓\n\nFortinet recently disclosed critical security flaws affecting FortiManager and FortiAnalyzer appliances. These vulnerabilities allow unauthenticated attackers to run malicious code or commands without logging in. Researchers found over 3,000 exposed hosts on the public internet, though exact vulnerability statuses vary. \n\nAdmins should immediately verify software versions, apply patches, and restrict access to ports 514 and 541. \n\n💾 Save this post and share with your IT team, and follow @CyberShieldAlerts for daily threat intelligence!",
+    "script": "Two critical Fortinet flaws could let remote attackers take over your servers without even logging in. Censys recently tracked over three thousand exposed FortiManager and FortiAnalyzer hosts on the public internet. These high severity vulnerabilities affect the FGFM and OFTP services on TCP ports 541 and 514, allowing unauthenticated remote code and command execution. While no active exploits are currently known, administrators need to act fast. Verify your installed software versions, apply the latest security patches immediately, and restrict access to ports 514 and 541 to trusted systems only.",
+    "hashtags": [
+      "fortinet",
+      "vulnerability",
+      "cybersecurity",
+      "infosec",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Critical Fortinet Flaws",
+        "headlineRest": "Threaten Remote Server Takeover Across Thousands of Exposed Hosts",
+        "body": "Two critical vulnerabilities in Fortinet products could allow remote attackers to execute arbitrary code or commands on vulnerable FortiAnalyzer and FortiManager appliances without authentication. Security researchers from Censys recently identified over 3,000 hosts exposed on the public internet, raising concerns about potential remote server takeovers. Fortinet has published advisories and assigned high CVSS severity scores to the flaws, though no active exploits have been reported yet. Administrators should immediately verify their installed software versions, apply the latest security patches, and restrict access to sensitive TCP ports to trusted systems.",
+        "hindiSummary": "फोर्टिनेट के दो गंभीर सुरक्षा खतरों से हजारों सर्वरों पर रिमोट टेकओवर का खतरा मंडरा रहा है।",
+        "imageQuery": "alarming server room cyber security threat"
+      }
+    ],
+    "generatedAt": "2026-12-09T15:17:55.471Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyber-security-news-critical-fortinet-flaws-threaten-remote-server-takeover-as-c-slide-01.png"
+    ],
+    "renderedAt": "2026-12-09T15:20:10.009Z",
+    "reelVideo": "cyber-security-news-critical-fortinet-flaws-threaten-remote-server-takeover-as-c-reel.mp4",
+    "reelDurationSeconds": 38.742494,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "c6402144287ad91c",
+  "notifiedAt": "2026-12-09T15:34:05.045Z"
+}
