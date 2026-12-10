@@ -1,0 +1,54 @@
+{
+  "id": "the-new-stack-ai-is-rewriting-the-rules-of-open-source-here8217s-what-10-tech-le",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The New Stack",
+    "category": "DevOps"
+  },
+  "article": {
+    "title": "AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us.",
+    "link": "https://thenewstack.io/ai-rewriting-open-source/",
+    "description": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us. appeared first on The New Stack.",
+    "content": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, and KubeCon + CloudNativeCon North America in Salt Lake City. Many of the people we interviewed lead open source foundations, maintain major projects, or build businesses on top of them. AI coding tools have flooded maintainers with contributions, blurred what &ldquo;open&rdquo; means for models, and pushed new standards out faster than the old governance playbooks can absorb them. Here&#8217;s how 10 of them see it. Manik Surtani, co-founder and CTO, Agentic AI Foundation &ldquo;Back in the old days of open source, right, you&#8217;d submit a pull request, you&#8217;d submit a fix, perhaps. I&#8217;m finding a lot of projects these days not wanting a fix. They&#8217;d rather just want your ideas and your feedback because generating code is easy enough and the maintainers can do that themselves.&rdquo; &ldquo;They&#8217;d rather just want your ideas and your feedback because generating code is easy enough and the maintainers can do that themselves.&rdquo; Watch the full interview: &ldquo;Be ready for change&rdquo;: AAIF&rsquo;s CTO on why the agent stack won&rsquo;t settle Angie Jones, VP, Agentic AI Foundation &ldquo;We actually switched to an issue-first model. So don&#8217;t just put up a PR, but make an issue. Let&#8217;s talk about the problem and the direction that we want to take with the maintainers. Collaborate on the design, and then who cares &mdash; your agent, my agent &mdash; the implementation is trivial. &#8230; A lot of maintainers are drowning right now.&rdquo; Watch the full interview: &ldquo;It is a rollercoaster ride&rdquo;: Angie Jones of the Agentic AI Foundation on keeping up with AI agents Dan Garfield, VP of open source, Octopus Deploy &ldquo;We see a lot more drive-by pull requests. Somebody shows up, they dump in their quick LLM-generated PR, they never come back to address the feedback you give them. &#8230; Your instinct might be to say we&#8217;re going to ban AI being used in PRs at all. Well, that doesn&#8217;t make any sense, right? There&#8217;s no way we can scale the management of the project without AI.&rdquo; &ldquo;Your instinct might be to say we&#8217;re going to ban AI being used in PRs at all. Well, that doesn&#8217;t make any sense, right? There&#8217;s no way we can scale the management of the project without AI.&rdquo; Watch the full interview: AI is flooding the software pipeline. Octopus Deploy says CD is the next bottleneck Mike Chambers, senior AI developer experience engineer, AWS &ldquo;There are so many models out there in the world today which are open-weight models, and we call them open weight very deliberately because they are, the weights are there, go use them, but you don&#8217;t tend to get to see things like the training code and the training data and all that kind of stuff.&rdquo; Watch the full interview: Does your AI agent need an LLM to decide what to do next? Robert Hodges, senior vice president of real-time analytics, EDB &ldquo;I think open source as a whole is going to undergo some changes. I think there will be a consolidation and shakeout of smaller projects. But on the other hand, developers, even people who are not Rustaceans with natural talents and Rust developed over 10 years, can now build new and interesting things.&rdquo; Watch the full interview: &ldquo;The data layer is very sticky&rdquo;: EDB on why AI agents still need trusted databases Todd Willey, chief architect, EDB &ldquo;It is the best of both worlds, where there&#8217;s no lock-in, right? Because it&#8217;s open source, I can take it with me. But until I actually need to, I have that trusted source that&#8217;s going to have my back through thick and thin.&rdquo; Watch the full interview: &ldquo;The data layer is very sticky&rdquo;: EDB on why AI agents still need trusted databases Bianca Lewis, executive director, OpenSearch Software Foundation &ldquo;That&#8217;s the beautiful thing about an open source project is that it&#8217;s the community driving what they need. It&#8217;s not a vendor saying, where can I make revenue from?&rdquo; Watch the full interview: &ldquo;We are not querying like humans anymore&rdquo;: OpenSearch&rsquo;s Bianca Lewis on why AI agents fail Boris Kurktchiev, field CTO, Teleport &ldquo;MCP revolutionized access to data, but it revolutionized it at such a speed that now it&#8217;s catching up to what it needs to be to be a true enterprise standard.&rdquo; Watch the full interview: &ldquo;Sandboxing AI agents isn&rsquo;t enough&rdquo;: Teleport&rsquo;s Boris Kurktchiev on securing autonomous AI Sean O&rsquo;Dell, developer experience, Dynatrace &ldquo;Just like any cloud native, any progressive or a new capability we have in the space, right? There&#8217;s competing standards, and I think from a Dynatrace perspective, I think our answer, and I think this is across the industry, is OpenTelemetry is the answer.&rdquo; Watch the full interview: Dynatrace unveils its AI observability playbook at KubeCon Shahar Azulay, CEO and co-founder, groundcover &ldquo;Some of them are even sending this data right now to Datadog and New Relic, but are not fully happy about it, and they&#8217;re kind of saying if there&#8217;s a solution, I would want to explore it. And right now, their options is open source and self-management, which is very hard.&rdquo; Watch the full interview: Why groundcover&rsquo;s CEO says agents are the power users of observability Watch all of our recent interviews on The New Stack&#8216;s YouTube channel, and subscribe so you don&#8217;t miss the next ones. The post AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us. appeared first on The New Stack.",
+    "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+    "image": ""
+  },
+  "score": 0.9992468101851852,
+  "selectedAt": "2026-12-10T17:08:08.067Z",
+  "generated": {
+    "caption": "AI is quietly overwhelming open-source software maintainers with a flood of low-effort, automated code submissions. \n\nTech leaders reveal that AI coding tools are changing how projects operate, shifting focus toward high-level ideas and design collaboration rather than simple code fixes. While this lets developers build faster, it's straining traditional project rules and overwhelming human maintainers.\n\n💾 Save & share this post, and follow @CyberShieldAlerts for daily security updates!",
+    "script": "AI coding tools are flooding open source software maintainers with contributions, and they are drowning right now. Tech leaders say projects are facing a wave of drive by pull requests from people dumping LLM generated code and never coming back to address feedback. While generating code has become easy, it is pushing new standards out faster than old governance playbooks can absorb them. Projects are now switching to issue first models to focus on ideas and design before implementation. Check your settings and stay updated on how AI is rewriting open source standards.",
+    "hashtags": [
+      "opensource",
+      "aicode",
+      "softwaredevelopment",
+      "infosec",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "AI Coding Tools",
+        "headlineRest": "Are Flooding Open Source Maintainers With Contributions",
+        "body": "Interviews with 10 tech leaders reveal that AI-generated code and drive-by pull requests are overwhelming open source project maintainers. While code generation has become easy, maintainers are shifting toward issue-first collaboration and ideas rather than dealing with endless automated code submissions. Industry experts note that projects must adapt their governance and management strategies to handle the massive influx of AI contributions. Open source communities are urged to collaborate closely on design and issues to prevent maintainers from drowning.",
+        "hindiSummary": "एआई कोडिंग टूल्स ओपन सोर्स प्रोजेक्ट्स में बहुत अधिक योगदान भेज रहे हैं, जिससे मेंटेनर परेशान हो रहे हैं।",
+        "imageQuery": "software developers looking at code"
+      }
+    ],
+    "generatedAt": "2026-12-10T17:08:52.405Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-new-stack-ai-is-rewriting-the-rules-of-open-source-here8217s-what-10-tech-le-slide-01.png"
+    ],
+    "renderedAt": "2026-12-10T17:09:29.131Z",
+    "reelVideo": "the-new-stack-ai-is-rewriting-the-rules-of-open-source-here8217s-what-10-tech-le-reel.mp4",
+    "reelDurationSeconds": 31.196009,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "6051e65a5b0a9fdb",
+  "notifiedAt": "2026-12-10T17:12:25.375Z"
+}
