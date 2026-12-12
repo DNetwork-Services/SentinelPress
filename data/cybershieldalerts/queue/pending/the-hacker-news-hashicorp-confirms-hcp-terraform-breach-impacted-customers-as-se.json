@@ -1,0 +1,54 @@
+{
+  "id": "the-hacker-news-hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-se",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The Hacker News",
+    "category": "Hacking News"
+  },
+  "article": {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "description": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+    "content": "",
+    "pubDate": "Sat, 12 Dec 2026 16:23:27 +0530",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+  },
+  "score": 0.9650425061728395,
+  "selectedAt": "2026-12-12T17:10:59.457Z",
+  "generated": {
+    "caption": "🚨 Your cloud infrastructure tools might be affected right now. \n\nHashiCorp confirmed that a security breach hit its hosted HCP Terraform service, forcing the platform offline since Wednesday. The IBM-owned company stated that unauthorized access impacted a \"small subset\" of customers, and they have already notified those affected directly. The service remains fully offline today as investigations continue.\n\nHave you checked your cloud environments? Save this post, share it with your team, and follow @CyberShieldAlerts for daily security updates!",
+    "script": "HashiCorp just confirmed a security breach of its HCP Terraform service, leaving the platform offline since Wednesday. While the IBM owned company says only a small subset of customers was impacted and has notified them directly, the service remains down with no confirmed return date. If you are an HCP Terraform user, check your communications from HashiCorp immediately to see if your account was affected.",
+    "hashtags": [
+      "hashicorp",
+      "terraform",
+      "databreach",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "HashiCorp Confirms",
+        "headlineRest": "HCP Terraform Breach Impacts Customers as Service Remains Offline",
+        "body": "HashiCorp has confirmed that a recent security breach of its hosted HCP Terraform service has impacted a small subset of customers. The IBM-owned company stated that it has already directly notified the affected users. The service has experienced an ongoing outage since unauthorized access was first detected on Wednesday, with no confirmed restoration date yet provided.",
+        "hindiSummary": "हैशिकोर्प ने एचसीपी टेराफॉर्म सुरक्षा उल्लंघन की पुष्टि की है और प्रभावित ग्राहकों को सूचित कर दिया है।",
+        "imageQuery": "cybersecurity server outage alarm dark"
+      }
+    ],
+    "generatedAt": "2026-12-12T17:11:02.780Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-hacker-news-hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-se-slide-01.png"
+    ],
+    "renderedAt": "2026-12-12T17:13:28.408Z",
+    "reelVideo": "the-hacker-news-hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-se-reel.mp4",
+    "reelDurationSeconds": 23.962993,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "3047c416264da6be",
+  "notifiedAt": "2026-12-12T17:15:34.964Z"
+}
