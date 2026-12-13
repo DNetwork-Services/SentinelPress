@@ -1,0 +1,54 @@
+{
+  "id": "the-hacker-news-microsoft-details-shadowwraith-windows-backdoor-that-compiles-an",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The Hacker News",
+    "category": "Hacking News"
+  },
+  "article": {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "description": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+    "content": "",
+    "pubDate": "Sat, 12 Dec 2026 15:14:28 +0530",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
+  },
+  "score": 0.8292948086419754,
+  "selectedAt": "2026-12-13T16:28:04.965Z",
+  "generated": {
+    "caption": "Hackers are using a stealthy backdoor to turn compromised Windows machines against their owners. \n\nMicrosoft recently revealed that a suspected Russian espionage group is deploying \"ShadowWraith,\" a backdoor that compiles and runs custom C# code directly in a computer's memory. Because the malicious code is sent by the attackers after the initial infection, the backdoor's behavior changes dynamically rather than relying on a fixed file. \n\nSave this post to stay informed, and follow @CyberShieldAlerts for daily threat intelligence updates!",
+    "script": "Hackers linked to Russia are using a stealthy new Windows backdoor called ShadowWraith to spy on targets. Microsoft revealed that this malware compiles and runs C sharp source code directly in the system's memory. Because the code is sent by the operators after infection, the backdoor's behavior can change on the fly, making it much harder to detect. Review your system security settings and monitor your Windows machines for unauthorized activity now.",
+    "hashtags": [
+      "shadowwraith",
+      "turla",
+      "malware",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "ShadowWraith Backdoor",
+        "headlineRest": "Compiles and Runs C# Code in Memory on Windows",
+        "body": "Microsoft has detailed a sophisticated Windows backdoor called ShadowWraith, which is suspected of being used by the Russian espionage group Turla. The malware uniquely compiles and executes C# source code sent directly by operators in memory on infected machines. Because the payload behavior is determined after infection rather than being fixed in a file, it presents distinct detection challenges for defenders. Organizations should review Microsoft's findings to enhance their threat hunting and monitoring capabilities against advanced persistence tactics.",
+        "hindiSummary": "Microsoft ने ShadowWraith नाम के एक नए Windows बैकडोर का खुलासा किया है जो मेमोरी में C# कोड चलाता है।",
+        "imageQuery": "cybersecurity windows malware analysis dark room"
+      }
+    ],
+    "generatedAt": "2026-12-13T16:28:08.551Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-hacker-news-microsoft-details-shadowwraith-windows-backdoor-that-compiles-an-slide-01.png"
+    ],
+    "renderedAt": "2026-12-13T16:28:13.611Z",
+    "reelVideo": "the-hacker-news-microsoft-details-shadowwraith-windows-backdoor-that-compiles-an-reel.mp4",
+    "reelDurationSeconds": 25.205261,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "000ca5ff0fba2cb3",
+  "notifiedAt": "2026-12-13T16:30:45.349Z"
+}
