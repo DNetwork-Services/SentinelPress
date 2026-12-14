@@ -1,0 +1,54 @@
+{
+  "id": "cyber-security-news-ai-powered-hackers-breach-nasa-and-us-government-agencies-th",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "Cyber Security News",
+    "category": "Cybersecurity"
+  },
+  "article": {
+    "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+    "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+    "description": "Hackers using an AI-powered hacking tool have broken into dozens of U.S. government servers, including systems tied to NASA, the Department of Energy, and the U.S. Patent Office, by exploiting a critical flaw in Microsoft&#8217;s web server software. The wave of attacks began within hours of the flaw going public, which left many website owners [&#8230;] The post AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw appeared first on Cyber Security News.",
+    "content": "Hackers using an AI-powered hacking tool have broken into dozens of U.S. government servers, including systems tied to NASA, the Department of Energy, and the U.S. Patent Office, by exploiting a critical flaw in Microsoft&#8217;s web server software. The wave of attacks began within hours of the flaw going public, which left many website owners with almost no time to install Microsoft&#8217;s fix. The vulnerability, called NemesIIS and tracked as CVE-2026-142748, affects Microsoft Internet Information Services (IIS) servers that run classic ASP.NET on the .NET Framework. It carries a severity score of 9.8 out of 10. In simple terms, one specially crafted web request lets an attacker run their own code on a vulnerable server, with no password or user click needed. As Cyber Security News reported in its first look at NemesIIS, even a fresh Windows install with IIS and ASP.NET turned on, and the default website left unchanged was open to attack. NemesIIS Flaw Fixed Adam Kues of Searchlight Cyber found the flaw during a month-long review of IIS with help from OpenAI&#8217;s Daybreak models. Searchlight and OpenAI reported it to Microsoft on December 2, and Microsoft shipped a fix six days later in its December 8 Patch Tuesday release. Searchlight Cyber&#8217;s research page describes the issue as a logic error rather than a memory corruption problem. Microsoft lists the affected products in its security update guide for CVE-2026-142748. Exploitation started on December 9, one day after the patch. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added NemesIIS to its Known Exploited Vulnerabilities catalog the same day and gave federal civilian agencies until December 12 to patch. Security firm Infrawatch tracked one threat actor through the attacker&#8217;s own records. At 13:24 UTC on December 9, the actor planted its first working web shell, a small hidden program that gives hackers a back door into a server, on a city government system. By 02:09 UTC the next morning, less than 13 hours later, it had working web shells on 81 U.S. government servers, according to Infrawatch&#8217;s analysis. The actor gained full SYSTEM control, the highest level of access on a Windows machine, on 31 of those servers by using public tools called EfsPotato and PrintSpoofer. The victims included 11 federal servers at 10 bodies, among them federal courts, 16 servers at 10 state agencies, and 54 servers at 45 local government bodies across 24 states. Attempts against at least 1,386 U.S. military servers all failed. SOCRadar, which studied the same campaign, later raised its count to 92 hosts at 78 organizations carrying web shells, with SYSTEM-level access on 38 hosts. The firm noted in its full report that these numbers come from the attacker&#8217;s own logs and have not been checked independently. NASA, Energy Department and Patent Office Among Victims Neither firm named the affected agencies, but Reuters reviewed the underlying data and found NASA, the National Park Service and the Department of Energy among the breached government domains. The U.S. Patent Office confirmed a &#8220;very limited&#8221; breach. Oak Ridge National Laboratory and the Nevada National Security Site also appear in the records. The Energy Department said it was looking into the reports and had secured its systems. NASA said it does not generally comment on specific vulnerability reports. Researchers added that the presence of nuclear research sites in the records does not mean classified data or weapons systems were reached. Infrawatch says, with near certainty, that the attacker used ARTEX or a modified copy of it. ARTEX is an AI penetration testing framework that a developer known as Autumn-27 published on GitHub in July 2026. It connects AI models to common hacking tools so agents can carry out tasks on their own. The author removed the code in October after reports of abuse, but copies keep spreading. Cyber Security News has tracked how hackers use the ARTEX framework to get into networks without any zero-day exploits. The logs show the agent handled roughly one task every minute. SOCRadar chief executive Huzeyfe Onal said AI now lets attackers move up to 100 times faster than before. The attackers exposed themselves. The actor left its working folder open on the internet, which let researchers collect the logs and see the full target list. Notes in those logs were partly written in Simplified Chinese. SOCRadar cautioned that this may only reflect the language used to instruct the AI agent and does not prove who is behind the hacks. Infrawatch counted about 510,000 internet-facing IIS servers running classic ASP.NET three days after the fix. Admins should install Microsoft&#8217;s December 8 .NET Framework update right away and also apply the December 10 out-of-band update for a related IIS flaw, CVE-2026-105519. Patching alone will not remove an attacker who is already inside. Teams should search web folders for unexpected .aspx, .ashx and .q7x files, check for strange activity from the w3wp.exe process, and rotate ASP.NET machine keys and other secrets. Disabling the Print Spooler service where it is not needed also helps. Any server with a confirmed web shell should be treated as fully compromised and rebuilt from a clean state. Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents The post AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw appeared first on Cyber Security News.",
+    "pubDate": "Mon, 14 Dec 2026 17:35:28 +0000",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/NASA-Cyberattack.webp"
+  },
+  "score": 0.9984599799382716,
+  "selectedAt": "2026-12-14T17:52:05.934Z",
+  "generated": {
+    "caption": "AI-powered hackers just breached NASA and dozens of U.S. government servers! 🚨\n\nAttackers used an artificial intelligence tool to rapidly exploit a critical Microsoft web server flaw within hours of it going public. This allowed them to break into systems across multiple federal, state, and local agencies without needing passwords or user clicks. \n\nMake sure to check your systems and apply the latest Microsoft patches immediately. \n\n💾 Save this post to share with your IT team, and follow @CyberShieldAlerts for daily threat intel!",
+    "script": "Hackers using an artificial intelligence tool breached dozens of United States government servers, including systems tied to NASA, the Department of Energy, and the U.S. Patent Office. The attacks exploited a critical 9.8 severity flaw in Microsoft Internet Information Services web servers that allowed attackers to run code without a password or user click. Within hours of the flaw going public, an attacker using an AI framework planted web shells on over eighty government servers, gaining full system control on dozens of them. Check your settings and install Microsoft's December eighth update right away.",
+    "hashtags": [
+      "nemesiis",
+      "cve2026142748",
+      "cybersecurity",
+      "cyberattack",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "AI-Powered Hackers",
+        "headlineRest": "Breach NASA and US Government Agencies via Microsoft IIS Flaw",
+        "body": "Hackers utilizing an AI penetration testing framework rapidly breached dozens of U.S. government servers, including systems at NASA and the Department of Energy, by exploiting a critical vulnerability in Microsoft Internet Information Services. Tracked as CVE-2026-142748 with a severity score of 9.8, the flaw allowed attackers to deploy web shells and gain high-level system access within hours of public disclosure. Administrators must immediately apply Microsoft's security updates, inspect web folders for unauthorized files, and rebuild any compromised servers from a clean state.",
+        "hindiSummary": "एआई-संचालित हैकर्स ने माइक्रोसॉफ्ट में गंभीर खामी का फायदा उठाकर नासा और अमेरिकी सरकारी एजेंसियों के सर्वर में सेंध लगाई।",
+        "imageQuery": "server room cyber attack alarming red"
+      }
+    ],
+    "generatedAt": "2026-12-14T17:52:24.910Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyber-security-news-ai-powered-hackers-breach-nasa-and-us-government-agencies-th-slide-01.png"
+    ],
+    "renderedAt": "2026-12-14T17:52:43.474Z",
+    "reelVideo": "cyber-security-news-ai-powered-hackers-breach-nasa-and-us-government-agencies-th-reel.mp4",
+    "reelDurationSeconds": 34.783492,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "d653130300b77d9a",
+  "notifiedAt": "2026-12-14T17:55:30.549Z"
+}
