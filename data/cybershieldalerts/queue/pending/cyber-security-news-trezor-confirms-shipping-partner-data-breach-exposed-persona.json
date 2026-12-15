@@ -1,0 +1,54 @@
+{
+  "id": "cyber-security-news-trezor-confirms-shipping-partner-data-breach-exposed-persona",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "Cyber Security News",
+    "category": "Cybersecurity"
+  },
+  "article": {
+    "title": "Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers",
+    "link": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
+    "description": "Hardware wallet maker Trezor says a data breach at shipping partner Skladon exposed personal information tied to 114,133 customers across two datasets disclosed in December. The records included names, phone numbers, delivery addresses, email addresses, and order details. Trezor said its own systems were not compromised and that no wallet backups, PINs or passphrases were [&#8230;] The post Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers appeared first on Cyber Security News.",
+    "content": "Hardware wallet maker Trezor says a data breach at shipping partner Skladon exposed personal information tied to 114,133 customers across two datasets disclosed in December. The records included names, phone numbers, delivery addresses, email addresses, and order details. Trezor said its own systems were not compromised and that no wallet backups, PINs or passphrases were exposed. In its December 14 breach update, Trezor said Skladon confirmed further leaks on December 9 and 13. One dataset affected 10,169 customers who placed orders between November 8 and December 4, 2026. The other contained 103,964 older orders, mostly from 2021, with the same types of personal information. Trezor said Skladon had not removed identifying details from those records, despite a policy requiring the data to be deleted or anonymized. Trezor Shipping Data Breach Trezor first disclosed the breach on November 16, a day after Skladon reported unauthorized access to systems holding customer shipping data. The original notice dated the breach to November 7 and said Trezor believed the attacker exported data for about 27,000 orders placed between August 9 and November 7. The December update does not explain how orders placed after November 7 became exposed or give a combined count of unique customers across the original disclosure and the two December datasets. The discovery of older records echoes a separate Trezor shipping breach involving ShipMonk. In September, Trezor disclosed that information on approximately 67,000 additional U.S. customers had been exposed after records from a previous shipping arrangement remained on file. The two incidents involved different providers, but both show how records kept long after delivery can widen the impact of a breach. Trezor also notified 7,161 customers who used Anonymous Pickup. Their exposed records contained the name used to place the order, an email address, and order details, but no home address or phone number. Most did not use their real names. Germany’s Discreet Pickup service requires a real name for shipping, so those names were exposed, although home addresses and phone numbers were not. Trezor did not specify whether those customers were included in the 114,133 figure. Knowing what someone bought, what they paid, and where it was delivered can make a fake support call, text, email, or letter more convincing. Trezor said some customers had already reported scam calls and warned that exposed delivery addresses also raise physical safety concerns. A separate campaign using fake Trezor and Ledger apps shows why customers should be wary of unexpected recovery prompts. That campaign has not been linked to the Skladon breach. Trezor says it will never call customers unsolicited or ask for a wallet backup, also known as a recovery phrase. Customers who receive an unexpected message should go directly to Trezor Support rather than follow a link, scan a QR code, or call a number in the message. Keep recovery words off websites and never share them with anyone claiming to be support. Trezor said it began emailing customers whose orders Skladon confirmed were affected on December 14. It has cut Skladon’s order data retention period from 90 days to 24 hours after delivery. Skladon has added security measures with help from Trezor’s security team, but its investigation is still open. Provide SOC With the Latest Threat Context from 16K Sources to Quickly Stop Incidents The post Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers appeared first on Cyber Security News.",
+    "pubDate": "Tue, 15 Dec 2026 17:02:46 +0000",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Trezor-Data-Breach.webp"
+  },
+  "score": 0.9725220432098766,
+  "selectedAt": "2026-12-15T21:59:31.716Z",
+  "generated": {
+    "caption": "Your home address and order history could be in the hands of scammers right now. 🚨\n\nHardware wallet maker Trezor confirmed that a data breach at a shipping partner exposed the personal details of 114,133 customers, including names, phone numbers, and delivery addresses. While Trezor's core systems and crypto wallets remain safe, this exposure opens the door for highly targeted phishing scams and physical security risks. \n\nRemember: Trezor will never call you or ask for your recovery phrase. \n\n💾 Save this post to share with fellow crypto users, and follow @CyberShieldAlerts for daily threat intel!\n\n#CyberSecurity #DataBreach #Trezor #CryptoSecurity #ThreatIntelligence",
+    "script": "Over one hundred thousand Trezor hardware wallet customers just had their personal shipping details exposed. A data breach at third party shipping partner Skladon leaked names, phone numbers, delivery addresses, and order histories across multiple datasets. While Trezor systems and wallet backups remained safe, the exposed information creates serious physical safety risks and makes phishing scams much more convincing. Attackers now know what customers bought and where it was delivered. Trezor has already begun emailing affected customers, and scam calls have already been reported. Watch out for unsolicited texts, calls, or emails pretending to be support, and never share your wallet backup or recovery phrase with anyone. Check your email to see if you were affected and go directly to official support if you receive any unexpected messages.",
+    "hashtags": [
+      "trezor",
+      "skladon",
+      "databreach",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Trezor Shipping Breach",
+        "headlineRest": "Exposes Personal Data of 114,133 Customers",
+        "body": "Hardware wallet maker Trezor announced that a data breach at shipping partner Skladon exposed the personal information of 114,133 customers across two datasets. The compromised records included names, phone numbers, delivery addresses, email addresses, and order details, though Trezor emphasized its own systems and wallet backups remained secure. Trezor has since reduced Skladon's data retention period to 24 hours and is notifying affected individuals. Customers should remain vigilant against targeted phishing scams and remember that Trezor will never call unsolicited or ask for recovery phrases.",
+        "hindiSummary": "ट्रेzor के शिपिंग पार्टनर में डेटा उल्लंघन के कारण 114,133 ग्राहकों की व्यक्तिगत जानकारी उजागर हो गई है।",
+        "imageQuery": "data breach cybersecurity warning screen"
+      }
+    ],
+    "generatedAt": "2026-12-15T22:06:23.295Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyber-security-news-trezor-confirms-shipping-partner-data-breach-exposed-persona-slide-01.png"
+    ],
+    "renderedAt": "2026-12-15T22:06:39.253Z",
+    "reelVideo": "cyber-security-news-trezor-confirms-shipping-partner-data-breach-exposed-persona-reel.mp4",
+    "reelDurationSeconds": 46.509569,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "cc2d778d461e3a01",
+  "notifiedAt": "2026-12-15T23:05:33.357Z"
+}
