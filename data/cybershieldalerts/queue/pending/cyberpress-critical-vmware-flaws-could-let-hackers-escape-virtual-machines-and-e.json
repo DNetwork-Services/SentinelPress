@@ -1,0 +1,54 @@
+{
+  "id": "cyberpress-critical-vmware-flaws-could-let-hackers-escape-virtual-machines-and-e",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "CyberPress",
+    "category": "News"
+  },
+  "article": {
+    "title": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+    "link": "https://cyberpress.org/critical-vmware-flaws/",
+    "description": "Broadcom has released advisory VMSA-2026-0012, which addresses 13 memory-corruption, privilege-escalation, and injection defects across ESX, vCenter, Workstation, Fusion, and Remote Console. The advisory is rated Critical, with CVSSv3 scores from 4.4 to 9.3. Broadcom lists no workarounds for any of the CVEs, so patching is the only remediation. The most severe cluster consists of three [&#8230;] The post Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code appeared first on Cyber Security News.",
+    "content": "Broadcom has released advisory VMSA-2026-0012, which addresses 13 memory-corruption, privilege-escalation, and injection defects across ESX, vCenter, Workstation, Fusion, and Remote Console. The advisory is rated Critical, with CVSSv3 scores from 4.4 to 9.3. Broadcom lists no workarounds for any of the CVEs, so patching is the only remediation. The most severe cluster consists of three guest-to-host escape primitives, each scoring 9.3. CVE-2026-149556 is a heap out-of-bounds access in the SVGA virtual device, reachable on ESX, Workstation, and Fusion when 3D graphics acceleration is enabled. Critical VMware Flaws CVE-2026-149557 is a heap overflow in the 9PFS shared-folder implementation, which is disabled by default. CVE-2026-149558 is an out-of-bounds write in the VMXNET3 paravirtualized network adapter. All three require local administrative privileges inside the guest. A successful exploit yields code execution in the host context, with scope change (S:C) breaking the guest-to-host trust boundary. Hypervisor escapes remain a high-value target because one compromised guest can expose every co-resident workload. Defenders tracking hypervisor attack chains will recognize the pattern of emulated-device attack surface being abused for VMX process takeover. CVE-2026-149568 has a different exposure model. It is an out-of-bounds write in Workstation, Fusion, and Remote Console that scores 8.8 and needs no guest privileges. Broadcom said an attacker only has to convince a user to open a crafted link, which gives it a network attack vector with user interaction. Workstation for Windows carries several host-side issues. CVE-2026-149559 is an HGFS reparse-point abuse that allows file read, write, create, and delete operations outside the shared folder boundary. CVE-2026-149560 and CVE-2026-149561 are local privilege escalation flaws in the VMware Authorization Service, one involving untrusted environment variable handling, and both permit escalation to SYSTEM. CVE-2026-149562 is a directory traversal in VMX log file path handling that enables arbitrary file writes when a crafted VMX file is powered on. CVE-2026-149563 is a 9PFS NULL pointer dereference that can crash the VMX process, and CVE-2026-149564 is an hcmon driver out-of-bounds read that can cause host denial-of-service. vCenter is affected by three flaws, including two command-injection paths. CVE-2026-149565 sits in the SMB workflow and can be triggered by tampering with backup data in a file-based backup repository. CVE-2026-149566 is an authenticated sendmail workflow injection that requires administrative privileges. CVE-2026-149567 is an unauthenticated server-side request forgery in the API Gateway that exposes internal services. Fixed builds include ESX 9.1.2.0, ESX 9.0.2.0200, ESX 8.0 U3m, vCenter 9.1.2.0100, vCenter 8.0 U3n, Workstation and Fusion 26H2, and Remote Console 13.1.2. The vCenter 9.0.x.x patch is still pending. Cloud Foundation 5.x and Telco Cloud deployments rely on asynchronous patching guidance. Patches are cumulative. CVEComponentFlaw ClassCVSSv3SeverityCVE-2026-149556SVGA device (ESX, Workstation, Fusion)Heap out-of-bounds access9.3CriticalCVE-2026-1495579PFS shared folders (Workstation, Fusion)Heap overflow9.3CriticalCVE-2026-149558VMXNET3 adapter (Workstation, Fusion)Out-of-bounds write9.3CriticalCVE-2026-149568Workstation, Fusion, Remote ConsoleOut-of-bounds write8.8ImportantCVE-2026-149565vCenter SMB workflowCommand injection8.8ImportantCVE-2026-149559HGFS (Workstation for Windows)Reparse point abuse8.1ImportantCVE-2026-149560VMware Authorization Service (Windows)Local privilege escalation7.8ImportantCVE-2026-149561VMware Authorization Service (Windows)Untrusted environment variable privilege escalation7.8ImportantCVE-2026-149562Workstation VMX log pathDirectory traversal7.3ImportantCVE-2026-149566vCenter sendmail workflowAuthenticated command injection7.2ImportantCVE-2026-149567vCenter API GatewayUnauthenticated SSRF7.2ImportantCVE-2026-149563Workstation 9PFSNULL pointer dereference6.0ModerateCVE-2026-149564Workstation hcmon driverOut-of-bounds read4.4Moderate Join 16,000+ SOC teams using ANY.RUN to streamline threat investigations and reduce manual effort. Explore for your team The post Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code appeared first on Cyber Security News.",
+    "pubDate": "Fri, 18 Dec 2026 08:38:29 +0000",
+    "image": "https://cyberpress.org/wp-content/uploads/2026/12/critical-vmware-flaws-could-let-hackers-escape-virtual-machines-and-execute-host-code-6b24ddabdebdd.webp"
+  },
+  "score": 0.9999490216049383,
+  "selectedAt": "2026-12-18T08:39:02.035Z",
+  "generated": {
+    "caption": "An attacker could break out of a virtual machine and take over the underlying host system. 🚨\n\nBroadcom has released a critical advisory addressing 13 security defects across VMware products, including severe guest-to-host escape flaws. Because no workarounds are available, patching your systems immediately is the only way to remediate these risks. \n\nSave this post to remind your team, share with fellow admins, and follow CyberShield Alerts for daily threat updates! 🛡️",
+    "script": "Critical VMware flaws could let hackers escape virtual machines and execute host code. Broadcom has just released advisory VMSA twenty twenty six zero zero twelve addressing thirteen defects across ESX, vCenter, Workstation, Fusion, and Remote Console. The most severe cluster features three guest to house escape primitives scoring nine point three, allowing an attacker who compromises a virtual machine to break the trust boundary and execute code in the host context. With no workarounds available, patching is the only remediation. Check your advisory details and apply the fixes now.",
+    "hashtags": [
+      "vmware",
+      "cybersecurity",
+      "vulnerability",
+      "cyberattack",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Critical VMware Flaws",
+        "headlineRest": "Allow Virtual Machine Escapes and Host Code Execution",
+        "body": "Broadcom has released advisory VMSA-2026-0012 to address 13 vulnerabilities affecting ESX, vCenter, Workstation, Fusion, and Remote Console products. The most severe defects include guest-to-host escape primitives and command injection flaws scoring up to 9.3 on the CVSSv3 scale. Because no workarounds are available, administrators must apply the latest cumulative patches immediately to secure their virtualized environments.",
+        "hindiSummary": "ब्रॉडकॉम ने महत्वपूर्ण वीएमवेयर कमियों को दूर करने के लिए पैच जारी किए हैं, जो हमलावरों को वर्चुअल मशीन से बाहर निकलने की अनुमति दे सकते हैं।",
+        "imageQuery": "alarming server room cyber security breach"
+      }
+    ],
+    "generatedAt": "2026-12-18T08:45:55.371Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyberpress-critical-vmware-flaws-could-let-hackers-escape-virtual-machines-and-e-slide-01.png"
+    ],
+    "renderedAt": "2026-12-18T08:46:07.742Z",
+    "reelVideo": "cyberpress-critical-vmware-flaws-could-let-hackers-escape-virtual-machines-and-e-reel.mp4",
+    "reelDurationSeconds": 35.78195,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "0be8c77c04ef7027",
+  "notifiedAt": "2026-12-18T08:48:41.026Z"
+}
