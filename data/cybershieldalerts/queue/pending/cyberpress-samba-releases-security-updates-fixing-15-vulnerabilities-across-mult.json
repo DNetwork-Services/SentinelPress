@@ -1,0 +1,54 @@
+{
+  "id": "cyberpress-samba-releases-security-updates-fixing-15-vulnerabilities-across-mult",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "CyberPress",
+    "category": "News"
+  },
+  "article": {
+    "title": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+    "link": "https://cyberpress.org/samba-releases-security-updates-fixing-15-vulnerabilities/",
+    "description": "The Samba Team has shipped coordinated security releases that remediate 15 CVE-tracked flaws spanning heap memory corruption, information disclosure, privilege escalation, and Active Directory domain compromise. Fixes are integrated into Samba 4.25.4, 4.24.11 and 4.23.15, while standalone patches are available for installations running 4.25.3, 4.24.10 and 4.23.14. The most severe weaknesses include CVE-2026-125632, a CVSS [&#8230;] The post Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade appeared first on Cyber Security News.",
+    "content": "The Samba Team has shipped coordinated security releases that remediate 15 CVE-tracked flaws spanning heap memory corruption, information disclosure, privilege escalation, and Active Directory domain compromise. Fixes are integrated into Samba 4.25.4, 4.24.11 and 4.23.15, while standalone patches are available for installations running 4.25.3, 4.24.10 and 4.23.14. The most severe weaknesses include CVE-2026-125632, a CVSS 9.8 heap memory disclosure in the svcctl service. On Active Directory domain controllers, unauthenticated adversaries can harvest the machine account password and subsequently replicate every domain password hash. Samba Releases Security Updates Fixing 15 Vulnerabilities File servers are also exposed, particularly where guest-accessible shares permit anonymous SMB sessions. Exfiltrated NTLM hashes and session keys could facilitate pass-the-hash authentication, lateral movement and persistent access. Equally critical is CVE-2026-135113, a pre-authentication heap buffer overflow in the AD DC LDAP server that may permit arbitrary code execution as root. The disclosure follows another unauthenticated RCE condition in Samba&#8217;s printing subsystem, where unsanitized shell metacharacters enabled command injection through malicious print jobs. CVE-2026-135115 introduces a local privilege escalation path through the ncalrpc_as_system authentication mechanism. An unprivileged local user can obtain a DCE/RPC session as NT AUTHORITY\\SYSTEM, potentially seizing the entire domain when the affected host operates as a controller. The defect impacts releases dating back to Samba 4.2.0. Domain controllers have faced comparable root-level exposure through a WINS hook command injection flaw, which allowed crafted NetBIOS names to reach the system shell. CVE-2026-135112 abuses multiple primaryGroupID replacement operations to insert an account into Domain Admins, whereas CVE-2026-142144 leverages numeric object identifiers to forge security principals. CVE-2026-142145 is a use-after-free condition affecting active LDAP searches. The advisory bundle also addresses weaknesses in the embedded Heimdal Kerberos implementation. CVE-2026-154253 is a Unicode-handling heap overflow reachable through PKINIT, the certificate-based pre-authentication extension. Kerberos trust boundaries remain attractive to adversaries, as demonstrated by DNS CNAME-driven authentication relay tradecraft targeting Windows Active Directory environments. Another notable issue, CVE-2026-151236, resides in the talloc hierarchical memory allocator. Its array functions truncate large element counts to 32 bits, potentially triggering heap overflows in calling code. Distributions linking Samba against system talloc must upgrade to version 2.6.0 and rebuild Samba alongside other dependent binaries. Security teams should immediately inventory AD domain controllers, SMB file servers and NAS appliances, prioritizing internet-reachable assets and hosts offering guest access. Disabling guest shares reduces anonymous exposure but does not eliminate exploitation by authenticated users. Administrators relying on vendor-maintained packages should verify backported fixes, since version strings may not reflect upstream numbering. Although reviewed reporting has not confirmed in-the-wild exploitation, defenders should examine SMB authentication logs, LDAP modifications, and privileged group membership for anomalous activity. Where credential disclosure is suspected, patching alone is insufficient. Organizations should rotate affected account secrets, revoke compromised sessions and initiate domain-wide incident response. Samba said administrators are strongly advised to upgrade or apply the official patches without delay. CVE IDCVSS v3.1ComponentFlaw and impactAffected versionsCVE-2026-1256329.8SMB svcctl serviceAnonymous heap disclosure exposing NT hashes, session keys and DC machine passwordSamba 3.4.0 and laterCVE-2026-1351139.8AD DC LDAPPre-authentication heap overflow with possible root code executionSamba 4.0.0 and later (64-bit AD DC)CVE-2026-1351158.8ncalrpc (local RPC)Local privilege escalation to SYSTEM, enabling domain takeover on AD DCSamba 4.2.0 and laterCVE-2026-1256368.8AD DCuserAccountControl parsing flaw turning computer accounts into DC accountsAll AD DC versionsCVE-2026-1351128.8AD DC LDAPprimaryGroupID manipulation granting Domain Admins membership4.16.0 and later, plus some 4.13 to 4.15 releasesCVE-2026-1421448.8AD DC LDAPDuplicate objectClass through numeric OIDs, forging security principalsAll AD DC versionsCVE-2026-1421478.8Heimdal KDCHeap overflow in Kerberos transited-field handlingSamba 4.0.0 and later (AD DC)CVE-2026-1512368.1talloc libraryElement count truncation causing heap overflowtalloc before 2.6.0CVE-2026-1421498.1AD DC LDAPRootDSE search double free with possible root code executionSamba 4.5.0 and laterCVE-2026-1421457.5AD DC LDAPUse-after-free during active LDAP searchAll AD DC versionsCVE-2026-1203757.5AD DC and client codeExcessive per-connection memory allocation causing exhaustionSamba 4.0.0 and later (AD DC)CVE-2026-1542537.5Heimdal PKINITUnicode-handling heap overflowSamba 4.0.0 and later with PKINITCVE-2026-1542547.1Heimdal KerberosAddress parsing crash and memory oracleSamba 4.0.0 and later (AD DC)CVE-2026-1542526.4Heimdal PKINITLegacy PKINIT request redirection to another serviceSamba 4.0.0 and later with PKINITCVE-2026-1421465.9AD DC LDAPPaged search comparison against freed memorySamba 4.10.0 and later Join 16,000+ SOC teams using ANY.RUN to streamline threat investigations and reduce manual effort. Explore for your team The post Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade appeared first on Cyber Security News.",
+    "pubDate": "Mon, 21 Dec 2026 08:43:04 +0000",
+    "image": "https://cyberpress.org/wp-content/uploads/2026/12/samba-releases-security-updates-fixing-15-vulnerabilities-across-multiple-versions-urges-users-to-upgrade-6b28e6770a749.webp"
+  },
+  "score": 0.9960298703703704,
+  "selectedAt": "2026-12-21T09:25:56.644Z",
+  "generated": {
+    "caption": "⚠️ Attackers could take over enterprise domain controllers using critical flaws in Samba!\n\nThe Samba Team just released urgent updates fixing 15 vulnerabilities, including severe memory corruption and code execution bugs. Unauthenticated attackers could exploit these weaknesses to harvest password hashes, escalate privileges, and compromise entire networks. \n\nAdministrators should immediately inventory their file servers and domain controllers to apply the official patches. \n\n💾 Save and share this alert to keep your team informed, and follow @CyberShieldAlerts for daily threat intelligence!",
+    "script": "Fifteen critical vulnerabilities have just been uncovered in Samba, putting domain controllers and file servers at severe risk. The flaws range from heap memory corruption and information disclosure to privilege escalation and active directory domain compromise. The most dangerous vulnerabilities allow unauthenticated attackers to harvest password hashes, execute arbitrary code as root, or escalate local privileges to system level. Fixes have been integrated into Samba versions 4.25.4, 4.24.11, and 4.23.15, with standalone patches available for other recent installations. Inventory your assets immediately and apply the official updates without delay.",
+    "hashtags": [
+      "samba",
+      "cybersecurity",
+      "vulnerability",
+      "infosec",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "15 Vulnerabilities",
+        "headlineRest": "Fixed in Samba Security Updates",
+        "body": "The Samba Team has released security updates to fix 15 vulnerabilities across multiple versions, including critical flaws that could lead to domain compromise and remote code execution. The most severe issues feature a CVSS score of 9.8, allowing unauthenticated adversaries to harvest password hashes or execute arbitrary code as root on Active Directory domain controllers. Security teams and administrators are strongly urged to immediately upgrade to the latest versions or apply official patches to protect their networks.",
+        "hindiSummary": "सांबा (Samba) ने कई वर्जन्स की 15 गंभीर कमियों को ठीक करने के लिए सिक्योरिटी अपडेट्स जारी किए हैं।",
+        "imageQuery": "cybersecurity server room alert red"
+      }
+    ],
+    "generatedAt": "2026-12-21T09:32:41.250Z"
+  },
+  "render": {
+    "slideImages": [
+      "cyberpress-samba-releases-security-updates-fixing-15-vulnerabilities-across-mult-slide-01.png"
+    ],
+    "renderedAt": "2026-12-21T09:32:46.389Z",
+    "reelVideo": "cyberpress-samba-releases-security-updates-fixing-15-vulnerabilities-across-mult-reel.mp4",
+    "reelDurationSeconds": 42.910476,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "e2233adc80f878b5",
+  "notifiedAt": "2026-12-21T09:34:45.160Z"
+}
