@@ -11,44 +11,44 @@
     "link": "topic://englishvault/conversation-asking-directions",
     "description": "Asking: 'Excuse me, could you tell me how to get to the station?' Giving: 'Go straight for two blocks, then turn left. It'll be on your right.' Common mistake: learners often say 'How can I go to...' instead of the more natural 'How do I get to...' or 'How can I get to...'.",
     "content": "Asking: 'Excuse me, could you tell me how to get to the station?' Giving: 'Go straight for two blocks, then turn left. It'll be on your right.' Common mistake: learners often say 'How can I go to...' instead of the more natural 'How do I get to...' or 'How can I get to...'.",
-    "pubDate": "2026-09-24T07:45:07.976Z",
+    "pubDate": "2026-12-24T09:09:53.371Z",
     "image": ""
   },
   "score": 1,
-  "selectedAt": "2026-09-24T07:45:07.976Z",
+  "selectedAt": "2026-12-24T09:09:53.371Z",
   "generated": {
-    "caption": "Lost and need directions? 🗺️ Many learners say \"How can I go to...\" but the more natural way is \"How do I get to...\" or \"How can I get to...\". For example: \"Excuse me, could you tell me how to get to the station?\" Keep it natural! Save this for later & follow @EnglishVault for daily English lessons.",
-    "script": "Aapne bhi kabhi ye mistake kiya hoga jab directions poochte ho?\nJab hum kisi se directions poochte hain, like 'station kaise jaana hai?', toh most people say 'How can I go to the station?'. But ye common mistake hai! The correct and natural way is 'How do I get to...' or 'How can I get to...'. Iska matlab hai, uss jagah tak kaise pahunche. For example: 'Excuse me, could you tell me how to get to the station?' Yeh wala sentence bilkul correct hai. Samjha?\nToh ab se, jab bhi directions poochne hon, use 'How do I get to...' or 'How can I get to...'. Ab clear ho gaya na?\nComment mein batao, ye tip aapko pata thi ya nahi! Aur English Vault ko follow karo for more!",
+    "caption": "Ever wandered around feeling a bit lost and not sure how to ask for help? 🧭\n\nWhen asking for directions, instead of saying \"How can I go to...\", try asking, \"Could you tell me how to get to the station?\" To guide someone, you can simply say: \"Go straight for two blocks, then turn left.\" \n\nSave this for your next trip, share it with a friend, and follow @TheEnglishVault for daily lessons! ✨",
+    "script": "Aapne bhi kisi se rasta puchte waqt kabhi na kabhi \"How can I go to\" bola hoga na? Ruko, ye choti si galti avoid karo. Next time jab rasta puchna ho, toh \"How can I go to the station\" ki jagah bolo, \"Excuse me, could you tell me how to get to the station?\" ya fir \"How can I get to...\" use karo. Aur agar rasta batana ho, toh bolo: \"Go straight for two blocks, then turn left. It'll be on your right.\" Simple hai na? Ab confuse mat hona. Save kar lo agle conversation ke liye aur follow karo aise hi English tips ke liye!",
     "hashtags": [
       "askingdirections",
-      "givingdirections",
+      "travelenglish",
       "learnenglish",
-      "speakenglish",
+      "vocabularybuilder",
       "englishseekhen"
     ],
     "slides": [
       {
         "type": "newscard",
         "badgeInitials": "EV",
-        "headlineHighlight": "How do I get to...",
-        "headlineRest": "— The Natural Way to Ask for Directions (Not 'How can I go to...')",
-        "body": "When asking for directions in English, it's most natural to use phrases like 'How do I get to...' or 'How can I get to...'. Many learners, however, mistakenly use 'How can I go to the station?', which while understandable, doesn't sound as fluent to native speakers. For example, you would politely ask, 'Excuse me, could you tell me how to get to the station?' When someone gives you directions, listen for clear instructions such as 'Go straight for two blocks, then turn left. It'll be on your right.' Mastering these phrases helps you navigate conversations smoothly.",
-        "hindiSummary": "किसी जगह का रास्ता पूछने के लिए 'How do I get to...' का उपयोग करना सबसे स्वाभाविक है।",
-        "imageQuery": "person asking directions street map"
+        "headlineHighlight": "Asking for Directions",
+        "headlineRest": "— Speak Confidently on the Street",
+        "body": "When navigating a new place, a polite phrase like 'Excuse me, could you tell me how to get to the station?' makes all the difference. When giving directions, you can guide someone by saying, 'Go straight for two blocks, then turn left. It'll be on your right.' A common mistake is saying 'How can I go to...' instead of the much more natural 'How do I get to...' or 'How can I get to...'.",
+        "hindiSummary": "रास्ता पूछने के लिए 'How do I get to...' का प्रयोग करें, 'How can I go to...' का नहीं।",
+        "imageQuery": "person asking for directions street"
       }
     ],
-    "generatedAt": "2026-09-27T08:29:10.809Z"
+    "generatedAt": "2026-12-24T09:16:49.349Z"
   },
   "render": {
     "slideImages": [
       "the-english-vault-curriculum-asking-for-and-giving-directions-slide-01.png"
     ],
-    "renderedAt": "2026-09-27T08:29:21.021Z",
+    "renderedAt": "2026-12-24T09:16:52.249Z",
     "reelVideo": "the-english-vault-curriculum-asking-for-and-giving-directions-reel.mp4",
-    "reelDurationSeconds": 56.448,
+    "reelDurationSeconds": 45,
     "hasVoiceover": true,
     "musicTrack": null
   },
   "approvalHash": "49ba2403a400317f",
-  "notifiedAt": "2026-09-27T08:32:07.322Z"
+  "notifiedAt": "2026-12-24T09:18:53.569Z"
 }
