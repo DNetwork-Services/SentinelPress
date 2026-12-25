@@ -1,0 +1,54 @@
+{
+  "id": "the-hacker-news-ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The Hacker News",
+    "category": "Hacking News"
+  },
+  "article": {
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+    "content": "",
+    "pubDate": "Fri, 25 Dec 2026 12:23:34 +0530",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg"
+  },
+  "score": 0.9862933580246913,
+  "selectedAt": "2026-12-25T09:21:35.905Z",
+  "generated": {
+    "caption": "🚨 Nearby attackers could force your iPhone to open files via AirDrop without you ever touching the screen.\n\nSecurity researchers revealed a flaw in iOS that let attackers pose as an iPhone owner and push a malicious PDF that opened automatically. This worked even on phones restricted to receive files only from contacts. Apple has officially patched this vulnerability in iOS 27.3.1. \n\nMake sure your device is updated! \n\n💾 Save and share to protect your friends, and follow @CyberShieldAlerts for daily security updates.",
+    "script": "A critical iOS security flaw could have let a nearby attacker force your iPhone to open a malicious AirDrop file without you ever tapping a thing, even if your settings were locked to contacts only. Security firm Calif discovered the vulnerability, which allowed an attacker to spoof the phone owner's identity. Apple officially fixed the flaw, tracked as CVE-2026-114015, in iOS version 27.3.1. To stay protected against this risk, make sure you update your iPhone right now.",
+    "hashtags": [
+      "ios",
+      "airdrop",
+      "cve2026114015",
+      "cybersecurity",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "iOS Certificate Flaw",
+        "headlineRest": "Allows Nearby Attackers to Force AirDrop Openings Without a Tap",
+        "body": "A newly disclosed certificate vulnerability in iOS allowed nearby attackers to spoof an iPhone owner's identity via AirDrop and push files that opened automatically without user interaction. The flaw bypassed security settings even when devices were restricted to receive files only from known contacts. Apple has addressed the vulnerability, tracked as CVE-2026-114015, with the release of iOS 27.3.1. Users should immediately update their devices to the latest software version to ensure protection against this exploit.",
+        "hindiSummary": "आईफोन के इस नए दोष के कारण हमलावर बिना टैप किए एयरड्रॉप के जरिए फाइलें खोल सकते थे, जिसे एप्पल ने अपडेट के जरिए ठीक कर दिया है।",
+        "imageQuery": "smartphone security vulnerability warning abstract"
+      }
+    ],
+    "generatedAt": "2026-12-25T09:28:20.057Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-hacker-news-ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to-slide-01.png"
+    ],
+    "renderedAt": "2026-12-25T09:28:35.303Z",
+    "reelVideo": "the-hacker-news-ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to-reel.mp4",
+    "reelDurationSeconds": 31.323719,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "3a8c4c8ad7343560",
+  "notifiedAt": "2026-12-25T09:31:05.139Z"
+}
