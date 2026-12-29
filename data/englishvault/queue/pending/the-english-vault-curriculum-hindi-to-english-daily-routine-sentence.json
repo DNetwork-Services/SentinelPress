@@ -11,44 +11,44 @@
     "link": "topic://englishvault/translation-daily-routine",
     "description": "Hindi: 'मैं सुबह जल्दी उठता हूं और टहलने जाता हूं।' English: 'I wake up early in the morning and go for a walk.' Teaching point: Hindi often omits the subject pronoun context that English requires explicitly; also note 'जाता हूं' (habitual present) maps to English simple present, not present continuous.",
     "content": "Hindi: 'मैं सुबह जल्दी उठता हूं और टहलने जाता हूं।' English: 'I wake up early in the morning and go for a walk.' Teaching point: Hindi often omits the subject pronoun context that English requires explicitly; also note 'जाता हूं' (habitual present) maps to English simple present, not present continuous.",
-    "pubDate": "2026-12-15T21:59:31.718Z",
+    "pubDate": "2026-12-29T09:53:55.324Z",
     "image": ""
   },
   "score": 1,
-  "selectedAt": "2026-12-15T21:59:31.718Z",
+  "selectedAt": "2026-12-29T09:53:55.324Z",
   "generated": {
-    "caption": "Ever translated your daily routine literally and felt like something was missing? \n\nIn Hindi, we often drop the subject pronoun, but English needs it explicitly! Plus, when talking about habits like going for a walk, we use the simple present tense instead of the continuous. \n\n👉 \"I wake up early in the morning and go for a walk.\"\n\nSave this tip for later, and follow @TheEnglishVault for daily lessons! 💛",
-    "script": "Aapne bhi kabhi kisi se bola hai I am going for a walk jab aapko actually roz subah jaana hota hai? Ye choti si mistake hum sab daily routine ke sentences bolte waqt karte hain. Dekho, Hindi mein hum bolte hain main subah jaldi uthta hoon aur tahalne jata hoon, jismein subject baar baar repeat nahi hota. Lekin English mein subject explicitly lagana padta hai, isiliye ye banega I wake up early in the morning and go for a walk. Aur yaad rakhna, ye habit ki baat ho rahi hai isiliye yahan simple present tense use hoga, present continuous nahi. Toh ab se jab bhi apna daily routine bataoge, yehi correct tarika use karoge. Comment mein batao aapka daily routine kya hai aur save kar lo taaki ye mistake dobara na ho.",
+    "caption": "Ever translated your daily routine directly from Hindi and wondered if it sounds quite right? \n\nIn Hindi, we often drop the subject pronoun, but English needs it to be explicit! We say \"I wake up early in the morning...\" plus, since it's a daily habit, we use the simple present tense (\"go\"), not the continuous. \n\n💾 Save this to remember, share with a friend, and follow The English Vault for daily English tips!",
+    "script": "Aapne bhi kisi ko \"I am going for a walk\" bolte suna hai jab wo roz subah walk par jaate hain? Ye choti si mistake hum sab karte hain. Jab aapko bolna ho ki main subah jaldi uthta hoon aur tahalne jaata hoon, toh English mein aap \"I am going\" nahi bol sakte kyunki ye aapki daily habit hai. Isliye aapko simple present tense use karna padega aur bolna hoga, I wake up early in the morning and go for a walk. Aur yaad rakhiye, Hindi mein chahe subject chhupa ho, English mein \"I\" lagana zaroori hai. Ab samajh aaya? Save kar lo agle conversation ke liye aur comment mein batao ye mistake aapne kab ki thi!",
     "hashtags": [
-      "dailyroutine",
-      "englishgrammar",
+      "dailyroutinesentences",
+      "hinditoenglish",
       "learnenglish",
-      "vocabularybuilder",
+      "englishgrammar",
       "englishseekhen"
     ],
     "slides": [
       {
         "type": "newscard",
         "badgeInitials": "EV",
-        "headlineHighlight": "मैं सुबह जल्दी उठता हूं",
-        "headlineRest": " — How to Say Your Daily Routine in English",
-        "body": "When translating daily habits from Hindi to English, remember that English always requires an explicit subject pronoun like 'I'. The Hindi habitual present 'जाता हूं' maps directly to the English simple present tense, so we say 'I go for a walk' rather than using continuous forms. Putting it all together gives us: 'I wake up early in the morning and go for a walk.'",
+        "headlineHighlight": "I wake up early",
+        "headlineRest": "— Translating Your Morning Routine",
+        "body": "When translating the Hindi sentence 'मैं सुबह जल्दी उठता हूं और टहलने जाता हूं', remember that English strictly requires an explicit subject pronoun like 'I', which Hindi often omits. Additionally, the habitual present 'जाता हूं' maps to the English simple present tense rather than the present continuous. This makes the correct English sentence: 'I wake up early in the morning and go for a walk.'",
         "hindiSummary": "मैं सुबह जल्दी उठता हूं और टहलने जाता हूं।",
-        "imageQuery": "person morning walk park sunrise"
+        "imageQuery": "morning walk sunrise peaceful park"
       }
     ],
-    "generatedAt": "2026-12-15T22:06:36.590Z"
+    "generatedAt": "2026-12-29T09:58:43.611Z"
   },
   "render": {
     "slideImages": [
       "the-english-vault-curriculum-hindi-to-english-daily-routine-sentence-slide-01.png"
     ],
-    "renderedAt": "2026-12-15T22:06:43.884Z",
+    "renderedAt": "2026-12-29T09:58:46.369Z",
     "reelVideo": "the-english-vault-curriculum-hindi-to-english-daily-routine-sentence-reel.mp4",
-    "reelDurationSeconds": 55.656,
+    "reelDurationSeconds": 46.44,
     "hasVoiceover": true,
     "musicTrack": null
   },
   "approvalHash": "9ea0e87dffe53b10",
-  "notifiedAt": "2026-12-15T23:05:36.421Z"
+  "notifiedAt": "2026-12-29T10:00:51.242Z"
 }
