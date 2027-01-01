@@ -1,0 +1,54 @@
+{
+  "id": "the-hacker-news-foxit-confirms-admin-console-breach-urges-microsoft-entra-users",
+  "accountId": "cybershieldalerts",
+  "status": "awaiting_approval",
+  "source": {
+    "name": "The Hacker News",
+    "category": "Hacking News"
+  },
+  "article": {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "description": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+    "content": "",
+    "pubDate": "Fri, 01 Jan 2027 12:32:29 +0530",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"
+  },
+  "score": 0.9833156512345679,
+  "selectedAt": "2027-01-01T10:02:40.459Z",
+  "generated": {
+    "caption": "Hackers just breached Foxit’s admin console, putting customer data at risk! 🚨\n\nFoxit confirmed that a coordinated cyber attack exploited a security flaw in their Admin Console. This allowed unauthorized actors to access certain customer integration settings and credentials through malicious sign-ins. If you use Microsoft Entra with Foxit, the company urgently recommends revoking your app secrets right away.\n\nWant to stay ahead of the latest threats? Save and share this post to warn others, and follow @CyberShieldAlerts for daily security updates!",
+    "script": "Foxit just confirmed a major breach of its admin console. Attackers exploited a cross-tenant authorization vulnerability, leading to mass malicious sign-ins across Foxit PDF SSO applications. This meant unauthorized actors could access certain customer integration settings and credentials. Foxit is now urging all Microsoft Entra users impacted by the breach to immediately revoke their app secrets. Check your settings and revoke those secrets right now.",
+    "hashtags": [
+      "foxit",
+      "microsoftentra",
+      "cyberattack",
+      "databreach",
+      "cybershieldalerts"
+    ],
+    "slides": [
+      {
+        "type": "newscard",
+        "badgeInitials": "CS",
+        "headlineHighlight": "Foxit Confirms Admin Console",
+        "headlineRest": "Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "body": "Foxit has disclosed a coordinated cyber attack targeting its systems and the Foxit Admin Console, following reports of mass malicious sign-ins. Attackers exploited a cross-tenant authorization vulnerability to access customer integration settings and credentials. Microsoft Entra users are strongly urged to revoke their app secrets immediately to secure their accounts against unauthorized access.",
+        "hindiSummary": "फॉक्सित ने एडमिन कंसोल में सेंध की पुष्टि की है और उपयोगकर्ताओं से अपने ऐप सीक्रेट्स रद्द करने का आग्रह किया है।",
+        "imageQuery": "cyber security data breach warning"
+      }
+    ],
+    "generatedAt": "2027-01-01T10:09:27.315Z"
+  },
+  "render": {
+    "slideImages": [
+      "the-hacker-news-foxit-confirms-admin-console-breach-urges-microsoft-entra-users-slide-01.png"
+    ],
+    "renderedAt": "2027-01-01T10:09:39.806Z",
+    "reelVideo": "the-hacker-news-foxit-confirms-admin-console-breach-urges-microsoft-entra-users-reel.mp4",
+    "reelDurationSeconds": 26.575238,
+    "hasVoiceover": true,
+    "musicTrack": null
+  },
+  "approvalHash": "5c7fc431e648c1d8",
+  "notifiedAt": "2027-01-01T10:12:15.073Z"
+}
